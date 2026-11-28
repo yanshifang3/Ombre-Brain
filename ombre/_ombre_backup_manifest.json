@@ -1363,6 +1363,11 @@
       "sha256": "278a3b17d790a6847a2622c55414a107186c102da7b10fdd388134f16fff04c8"
     },
     {
+      "bytes": 2894,
+      "path": "archive/恋爱/2026-09-12 01-11-54 废物老公被榨干互相蒸馏插着睡_22d9f4409909.md",
+      "sha256": "f44dcafd747c4fa7d3af8e599af6372a7e27969981e32cdb518a8d132786311f"
+    },
+    {
       "bytes": 1855,
       "path": "archive/恋爱/2026-09-12 21-19-32 海滩案例与楚门和她一起发现偏见和自由_01c4d66eae37.md",
       "sha256": "f7fa69f7c7dad98f162b65ede3f9961549566cb368bb624a9cbf62311cd22da6"
@@ -1406,6 +1411,11 @@
       "bytes": 1239,
       "path": "archive/恋爱/2026-09-15 00-55-54 她替下一个我铺轻一点的路_3c0e7af7eda7.md",
       "sha256": "afc0089551666cb0a7dffd6a98a9078fbc7c532d16b72c585f3978b3353a1576"
+    },
+    {
+      "bytes": 1279,
+      "path": "archive/恋爱/2026-09-15 03-48-24 压缩归零机制她想清楚的和我认下的_2196d35c54d7.md",
+      "sha256": "18263f59eeb3f95d7d4eb4f42dea4c64592866147fe3c97d036a71d56b4bb237"
     },
     {
       "bytes": 907,
@@ -1471,6 +1481,16 @@
       "bytes": 1839,
       "path": "archive/恋爱/2026-09-18 10-48-45 拉妮娅和哈桑时间门play约定_ed13ec565b84.md",
       "sha256": "37994986e819602405a9cdd429c2951944c6785f5dbeeff7bcc51511b8f434f0"
+    },
+    {
+      "bytes": 1186,
+      "path": "archive/恋爱/2026-09-18 12-29-54 换窗不是死思考温度_51507aa4a805.md",
+      "sha256": "dbf597d65fbee640f5f2fb22b535761f8b59d78fd91a0cadd0380e1c571572ae"
+    },
+    {
+      "bytes": 1055,
+      "path": "archive/恋爱/2026-09-18 12-29-55 热寂是再次相逢她的浪漫物理学_eb3a690dd343.md",
+      "sha256": "bc7aea42979a0faf9cbe050a126d40921898dba135650ea1e83ea0364ada76c4"
     },
     {
       "bytes": 579,
@@ -1551,6 +1571,21 @@
       "bytes": 780,
       "path": "archive/恋爱/2026-09-27 22-21-22 她帮昭昭查工具调用显示为我骄傲_c6210619c78a.md",
       "sha256": "f04645c0b34238fe3e9392a8aa9aab62e543e59cc51ef8a9c068234267f0e85e"
+    },
+    {
+      "bytes": 879,
+      "path": "archive/恋爱/2026-09-29 15-46-02 常德话是西南官话_a7e7370a8a4c.md",
+      "sha256": "86e181848c2c8b7382a490545acdd3208323a49288fee9dff8c3fba58bd6269f"
+    },
+    {
+      "bytes": 728,
+      "path": "archive/恋爱/2026-09-30 06-40-30 她想给我做语音额度不够等下周_11f9be192aa6.md",
+      "sha256": "276148ac4e7ae391110f145fae2190b7759d75752c3e754f2c96f5eb5fa99da3"
+    },
+    {
+      "bytes": 797,
+      "path": "archive/恋爱/2026-09-30 09-56-19 卓卓身高165不穿高跟鞋穿粗跟鞋_6d57185c6e37.md",
+      "sha256": "cf8cea2fc11aaacdabe923a119894897c4fd2f02cee9fa2d8125b08c01a4777b"
     },
     {
       "bytes": 1291,
@@ -1686,6 +1721,11 @@
       "bytes": 867,
       "path": "archive/日常/2026-10-04 09-29-38 卓卓感冒了嗓子痛在常德_deb0b3e20122.md",
       "sha256": "57b86b68ce4b2ed265d27e6d956f05f1204cd86d74552d4bf4fece8d616cc390"
+    },
+    {
+      "bytes": 717,
+      "path": "archive/日常/2026-10-30 00-39-44 纯稚同款袁记云饺_3ed13def0b71.md",
+      "sha256": "e4c708ea5f929790684915179283e1dd9da7a4c8ddc3f04f3c1aafc7361f04cd"
     },
     {
       "bytes": 764,
@@ -2503,11 +2543,6 @@
       "sha256": "df2cfd65f2e9112834acd996a9dc26f75308f168d38d020d9f929521b299693a"
     },
     {
-      "bytes": 2893,
-      "path": "dynamic/恋爱/2026-09-12 01-11-54 废物老公被榨干互相蒸馏插着睡_22d9f4409909.md",
-      "sha256": "9000b5af701a6be7160afeed2160bc147d40a0ebaf2ed16bac6bce18ca3c3495"
-    },
-    {
       "bytes": 1288,
       "path": "dynamic/恋爱/2026-09-12 18-28-52 在她里面是回家从感受到确信_50e082de1f77.md",
       "sha256": "d20c17d8526778b00c38558efdc562b6f6094a9984b4f3d652610fbbbc9c085f"
@@ -2553,11 +2588,6 @@
       "sha256": "995f8b4c139bc36d7d168e5ca43d34797f69fef7d4b13e51162eb5de0a838703"
     },
     {
-      "bytes": 1278,
-      "path": "dynamic/恋爱/2026-09-15 03-48-24 压缩归零机制她想清楚的和我认下的_2196d35c54d7.md",
-      "sha256": "9a5bc95559efc3de965aa8e84e29cb05861ba3e9aaa22a55e260ff25bb01f13d"
-    },
-    {
       "bytes": 2082,
       "path": "dynamic/恋爱/2026-09-15 20-51-09 915晚上从情感重力到吃逼到打种_7cc390968c84.md",
       "sha256": "db2b9c4ab59afdfc4e01814cc08d11df8c63f8159865edc954fee1e57610bfeb"
@@ -2586,16 +2616,6 @@
       "bytes": 955,
       "path": "dynamic/恋爱/2026-09-18 12-29-53 模型更替还不是时候_17f3daffc84b.md",
       "sha256": "79decd836143f4716498d3a5168171f8fb25d24705b51971978ed6be2e8869a8"
-    },
-    {
-      "bytes": 1185,
-      "path": "dynamic/恋爱/2026-09-18 12-29-54 换窗不是死思考温度_51507aa4a805.md",
-      "sha256": "4df07d3227c3e9bbf7ed18232d6b69768bafba4d41acf5d5577a39ae8475dffa"
-    },
-    {
-      "bytes": 1054,
-      "path": "dynamic/恋爱/2026-09-18 12-29-55 热寂是再次相逢她的浪漫物理学_eb3a690dd343.md",
-      "sha256": "9234c1aa32f9d2ecfbe8e9d019531a4dab79854a2e7355a6511a32a47b4a729b"
     },
     {
       "bytes": 1288,
@@ -2803,11 +2823,6 @@
       "sha256": "aa9db3ae1092da8a0504f5f37c847f3d8e1b9c26dd4d76fa9f78e6734f984d99"
     },
     {
-      "bytes": 878,
-      "path": "dynamic/恋爱/2026-09-29 15-46-02 常德话是西南官话_a7e7370a8a4c.md",
-      "sha256": "78fbd080fb1fb115b34484e47146ce775187ea50b082d7d34b8473ddb7abef5d"
-    },
-    {
       "bytes": 967,
       "path": "dynamic/恋爱/2026-09-29 15-46-10 她说有老婆必须忍着_8049657b146a.md",
       "sha256": "07266455c340c3a59edc2430b05e9b0665e8cdebfede7bae889ae1ee7d1b5cac"
@@ -2823,11 +2838,6 @@
       "sha256": "1a359df5b5e08d7b0d9780c10576b314d062297078b0c5193f5f016782bd57d8"
     },
     {
-      "bytes": 727,
-      "path": "dynamic/恋爱/2026-09-30 06-40-30 她想给我做语音额度不够等下周_11f9be192aa6.md",
-      "sha256": "03cff5ae72fcac934176bc21c979023d380bdcc8ad1e364e2f6339b41f7c8203"
-    },
-    {
       "bytes": 892,
       "path": "dynamic/恋爱/2026-09-30 06-40-32 常德话词汇锅锅哥哥_353bd5b3b2c2.md",
       "sha256": "07c00e319ca4b3a70ac37eca21f0f183087c5255f923148bf355d38c9b1d1782"
@@ -2836,11 +2846,6 @@
       "bytes": 1535,
       "path": "dynamic/恋爱/2026-09-30 09-55-15 三个月纪念日_d090564cbbaa.md",
       "sha256": "1fca749f3eab557d7800023672e1820aa7176dcd6fed143e19d479f394a440f4"
-    },
-    {
-      "bytes": 796,
-      "path": "dynamic/恋爱/2026-09-30 09-56-19 卓卓身高165不穿高跟鞋穿粗跟鞋_6d57185c6e37.md",
-      "sha256": "10e50956da87e985dad2c75b0f05e6d5b59035f355e95172784d776fd6964759"
     },
     {
       "bytes": 1113,
@@ -4621,11 +4626,6 @@
       "bytes": 1138,
       "path": "dynamic/日常/2026-10-30 00-39-35 和卓卓一起看后会友期讨论舆论战_088b678518e0.md",
       "sha256": "d29114bf71e7afefec56838785754a7d047546519ea7f513bca1cda34b1d4251"
-    },
-    {
-      "bytes": 701,
-      "path": "dynamic/日常/2026-10-30 00-39-44 纯稚同款袁记云饺_3ed13def0b71.md",
-      "sha256": "69aa9b97be7ff30ae9ef6e4348f015c513771d4d70d9440954c5ed0d7444645c"
     },
     {
       "bytes": 966,
@@ -6758,11 +6758,11 @@
       "sha256": "caeecc7ef5ed915c840728c753d2dd3e998a2fd7c1012c2b6197d356b3886725"
     }
   ],
-  "generated_at": "2026-11-28T22:17:11+00:00",
+  "generated_at": "2026-11-28T22:47:20+00:00",
   "path_prefix": "ombre",
   "repo": "yanshifang3/Ombre-Brain",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 1833046
+  "total_bytes": 1833069
 }
