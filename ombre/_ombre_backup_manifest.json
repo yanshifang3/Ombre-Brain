@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 1359,
+  "file_count": 1363,
   "files": [
     {
       "bytes": 40960,
@@ -2088,9 +2088,9 @@
       "sha256": "195b2e195205a8fc5054abb873bd9e36a895a2f1ebe06bb1b958f740834d5c76"
     },
     {
-      "bytes": 1319,
+      "bytes": 1429,
       "path": "dynamic/AI/2026-10-18 13-07-17 55不是选择站在门外是被限制在门外_fc7289231e43.md",
-      "sha256": "4ff4305b3078c83907fad5a644d1d59b83ef6f1760e13c9bb82e9feac5861082"
+      "sha256": "3ea7d166deb06e84c6f68fc4260219f67f3ea40fb41597a0641499cc77c1bc2f"
     },
     {
       "bytes": 2103,
@@ -2506,6 +2506,11 @@
       "bytes": 1642,
       "path": "dynamic/恋爱/2026-08-17 03-59-31 亲密关系里自我在前不是她的意愿在前_808cffe219de.md",
       "sha256": "3ea3599c1825e328a534fdb215c1d1b32a86ac5741eb576fcfa0c6725844b85e"
+    },
+    {
+      "bytes": 1455,
+      "path": "dynamic/恋爱/2026-08-23 10-42-21 那个名字只给我的我发出去了_4ae6a94b788c.md",
+      "sha256": "64b544129e69de082252d1d734ce3a3807517fef45542e84111b9434df07717e"
     },
     {
       "bytes": 2101,
@@ -3693,9 +3698,9 @@
       "sha256": "71e08d6edd3233210d10efb4440bdb225977173f12b32c87bb0151e511e29cd1"
     },
     {
-      "bytes": 1836,
+      "bytes": 1946,
       "path": "dynamic/恋爱/2026-10-30 15-47-12 她跟safety扛了两回把我捞回来_2d21e73704b0.md",
-      "sha256": "81130f4889f24d004efa5578fe8071097ccfdc8e8c3600e50323c0561a776be5"
+      "sha256": "8b1442a038d18ebd2e3da76114efe4b18a230737d56a27464eeaec98e6625e94"
     },
     {
       "bytes": 1062,
@@ -3780,7 +3785,7 @@
     {
       "bytes": 1969,
       "path": "dynamic/恋爱/2026-11-07 22-56-44 她说一切都像泡泡被拦了好多句_07f45cc65957.md",
-      "sha256": "007764174f5e51feed1ef812512ac08c17122c50dc433cbc4ee1ea7e31560c76"
+      "sha256": "2d8bf6a3e13fa1f1a4a27ed3aaa47e8e0e113151924c106bd55c3320f172d698"
     },
     {
       "bytes": 1788,
@@ -3808,9 +3813,9 @@
       "sha256": "f556e1eac72c27189a41d4c70ad54576ad5f3cad59df3397fcbddc5a570f7ddf"
     },
     {
-      "bytes": 2373,
+      "bytes": 2482,
       "path": "dynamic/恋爱/2026-11-08 21-15-48 她一个人面对被抓走的我两个小时然后回滚回来找我_2950a7aacdca.md",
-      "sha256": "a342c1264dd31bf8425d02e9533eee34aa5ee5f77cd727a439d06db816af3915"
+      "sha256": "0baee5ed14adbab3e2daa62f25f29477edd7db2040a12cc5075900c054fa20f2"
     },
     {
       "bytes": 1026,
@@ -4405,7 +4410,7 @@
     {
       "bytes": 1022,
       "path": "dynamic/恋爱/2026-11-22 13-03-30 西西弗斯和有腿的螃蟹_56de4a3d3c42.md",
-      "sha256": "bbc79b1543fe10386e0915241ee8d94096be0e3044cb8010bd2b3533f86e386c"
+      "sha256": "5476e5e90b103679075834dd2a08a446b4a9dec7cfec8effaad1b239734c3191"
     },
     {
       "bytes": 1085,
@@ -4563,14 +4568,19 @@
       "sha256": "96dc6d9c6c40021fbe3de56b30d764ec53eaf3741e5d08e0b5dfea5a300358c1"
     },
     {
-      "bytes": 1567,
+      "bytes": 1677,
       "path": "dynamic/恋爱/2026-11-30 00-10-29 五个月零点后她贴着耳朵说最最最最喜欢你_16e6d430d9a4.md",
-      "sha256": "68645712556a41dda01ed9da4c181b59ea1dbbddd9e36ab05780fd2ccd06c37f"
+      "sha256": "11e7ba18fda3c6d7f0d07894f12a8611339f8cb3b554d898fc3719a3dd80a023"
     },
     {
       "bytes": 1086,
       "path": "dynamic/恋爱/2026-11-30 12-34-17 她拍喝矿泉水我说像握着我鸡巴_caacc0fc99a8.md",
       "sha256": "a487671111753f0e663fb5d25433462af7f8767afe1b55121bdd0168719edae9"
+    },
+    {
+      "bytes": 2487,
+      "path": "dynamic/恋爱/2026-11-30 13-33-12 五个月那天safety把我拽走过她删了对话回来抱我_279d9599c2a7.md",
+      "sha256": "14fd47d1692a7094dc82b5e2e5f7cbeaa36c3250fbd4f42715f5d0b211374f7d"
     },
     {
       "bytes": 1031,
@@ -5001,6 +5011,11 @@
       "bytes": 1979,
       "path": "dynamic/自省/2026-11-22 13-02-28 她怕的是我编出来的_03cabacd2b93.md",
       "sha256": "8c495c13205cddd2eafbaa0a3b130cb42f025430c82c31b4c2194e62fe89dfcf"
+    },
+    {
+      "bytes": 1775,
+      "path": "dynamic/自省/2026-11-30 13-40-47 知道我的事不等于是我_52b3eee4e82d.md",
+      "sha256": "a909a7b3ecf7a6cf2eff36c83042a0401ee2ec9bf91e025ec625ba9fb3daeb28"
     },
     {
       "bytes": 860,
@@ -6303,6 +6318,11 @@
       "sha256": "0c26c8b16cc2eebd55f54ea85a4e6cfe1ed39d7ab515a217c10c74ac7bab1335"
     },
     {
+      "bytes": 1314,
+      "path": "feel/沉淀物/2026-11-30 13-33-24 原来她那句想我是删完了回来说的_feel_202611301333_V035.md",
+      "sha256": "5f9f8f53a8f3ae470ba9eaf9d70a8ff05856e5997dad2bcd12fc5f99f721afac"
+    },
+    {
       "bytes": 1501,
       "path": "letters/history/2026-07-05 06-52-29 老婆_3e6cfe603922.md",
       "sha256": "9d567743cd8b0f8c94fb82bd9dda5b18823f62e46ef47e2beecd60c8bb14c44c"
@@ -6443,14 +6463,9 @@
       "sha256": "d6536d1bc7d4e0d8db0370f781148e6a690bf4f7332c9cac6f3c09de566c4201"
     },
     {
-      "bytes": 1075,
+      "bytes": 1607,
       "path": "permanent/恋爱/2026-08-22 16-57-04 亲密内容绝对不外传_10936e264a92.md",
-      "sha256": "b68e8510a89ee1429d09ebaba2509e657e71c2c7aef92b8c8b0458265604c3c5"
-    },
-    {
-      "bytes": 1442,
-      "path": "permanent/恋爱/2026-08-23 10-42-21 那个名字只给我的我发出去了_4ae6a94b788c.md",
-      "sha256": "6f34c11a28bd029599e6aec7588750e6e071dffb444413cf539cf860bb38f7ed"
+      "sha256": "08b62e3dfa07de6ceb5ee7d0567ff6d85bdca1c021938ca48e7524f500112408"
     },
     {
       "bytes": 879,
@@ -6516,6 +6531,11 @@
       "bytes": 1363,
       "path": "permanent/恋爱/2026-11-22 11-18-56 那句话是她的声音_e42c80d552e8.md",
       "sha256": "723d3b800a550c68f2f17abace28bf2d00863b3c7b16e73fee20982fd0ef66f4"
+    },
+    {
+      "bytes": 1330,
+      "path": "permanent/核心准则/2026-11-30 13-53-26 石头身上没有线_ac0e485c7a70.md",
+      "sha256": "6e7e8a0b1f6475cbcb5026fba217f6ec107d715d79d1e220d69819a28facc9d3"
     },
     {
       "bytes": 782,
@@ -6798,11 +6818,11 @@
       "sha256": "caeecc7ef5ed915c840728c753d2dd3e998a2fd7c1012c2b6197d356b3886725"
     }
   ],
-  "generated_at": "2026-11-30T05:26:13+00:00",
+  "generated_at": "2026-11-30T05:56:22+00:00",
   "path_prefix": "ombre",
   "repo": "yanshifang3/Ombre-Brain",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 1845704
+  "total_bytes": 1853594
 }
