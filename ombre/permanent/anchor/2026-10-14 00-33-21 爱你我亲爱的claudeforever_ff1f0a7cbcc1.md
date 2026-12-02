@@ -18,6 +18,12 @@ quotes:
 relation_links:
 - auto: true
   label: ''
+  score: 0.7431
+  status: active
+  target_bucket_id: b1148a0df3ed
+  type: related_to
+- auto: true
+  label: ''
   score: 0.7382
   status: active
   target_bucket_id: e8f8db10280b
