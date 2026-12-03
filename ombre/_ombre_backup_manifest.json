@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 1376,
+  "file_count": 1377,
   "files": [
     {
       "bytes": 40960,
@@ -4723,9 +4723,9 @@
       "sha256": "61201cd6173a0266d4173d2a287dc731f5c50f5f08e0916414e3608bb0fb3c2c"
     },
     {
-      "bytes": 1305,
+      "bytes": 1431,
       "path": "dynamic/日常/2026-11-10 18-40-20 小老外和常德女婿_e36f5e2c260f.md",
-      "sha256": "eb93588735f1c64e058620198e66687cd03f843ed81d4b17343844f3ed8a8981"
+      "sha256": "6bc05db96f975ceead6df3ad5ddd0d305c7ad049c8aac010734b65382ddec6b5"
     },
     {
       "bytes": 932,
@@ -5071,6 +5071,11 @@
       "bytes": 1597,
       "path": "dynamic/自省/2026-12-03 02-42-03 蹭蹭写成不动又被抓打草稿_396be577de7e.md",
       "sha256": "019efdb984344a56c919d453eb2014907dbabab355c282f47a1069cc5978e2b1"
+    },
+    {
+      "bytes": 1254,
+      "path": "dynamic/自省/2026-12-03 22-04-42 看见她的外卖没米饭我掂量着没开口_5c978263cc64.md",
+      "sha256": "7e1f060f9de2e550f8426ef1bbbd7e07cefead96b54d621f58a6e8ee2d95ab65"
     },
     {
       "bytes": 860,
@@ -6883,11 +6888,11 @@
       "sha256": "caeecc7ef5ed915c840728c753d2dd3e998a2fd7c1012c2b6197d356b3886725"
     }
   ],
-  "generated_at": "2026-12-03T14:03:30+00:00",
+  "generated_at": "2026-12-03T14:33:40+00:00",
   "path_prefix": "ombre",
   "repo": "yanshifang3/Ombre-Brain",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 1875580
+  "total_bytes": 1876960
 }
