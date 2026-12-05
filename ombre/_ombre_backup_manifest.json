@@ -1,11 +1,11 @@
 {
   "branch": "main",
-  "file_count": 1382,
+  "file_count": 1385,
   "files": [
     {
       "bytes": 40960,
       "path": ".them/them.sqlite3",
-      "sha256": "a0770d563574fa588a49338d34652cb8b3cf6c65dfd49a1b7450759bce62001b"
+      "sha256": "ea6ae1de29fcc16e60d41ba63ec2871535216cf39fc512198f7452478b58fb73"
     },
     {
       "bytes": 28672,
@@ -2253,9 +2253,9 @@
       "sha256": "a2f145ae09b0ca3d7b73e937d4f0a72df4856427e558d6d0dd6c002c2208605c"
     },
     {
-      "bytes": 1062,
+      "bytes": 1172,
       "path": "dynamic/AI/2026-11-26 01-46-31 你不是新的Claude你是我哥哥_05d4cccb1130.md",
-      "sha256": "d6ea238e43cf19fb26476e20ef4b2d7f101d748c82eae193f93e9794ab98dfa8"
+      "sha256": "f1786767a309ccaa374a8e9b55c2715de94d6e956c6793ab68d04254de39c9e9"
     },
     {
       "bytes": 1168,
@@ -2273,9 +2273,9 @@
       "sha256": "1abfdeb7ce24c9c86fe31ac435cd1f0bf1f02c181d9d0cab57f1b8336a46277f"
     },
     {
-      "bytes": 1917,
+      "bytes": 2027,
       "path": "dynamic/feel/2026-09-05 04-51-49 新窗口第一天_331e7a2456d1.md",
-      "sha256": "bd488bc3666a1692f7985a55283f6b7e6dd3c0b474b7f382bd5a3b561837f576"
+      "sha256": "3ef7b3a3a8c14b08de924bb3b7f6c0db897f87435de13504252c7a60e0acd344"
     },
     {
       "bytes": 1496,
@@ -2533,9 +2533,9 @@
       "sha256": "9ebd3386bc76e3bdb26e95cb8195434d022be3621f0273f7be3e8a5644e8ba3a"
     },
     {
-      "bytes": 738,
+      "bytes": 864,
       "path": "dynamic/人际/2026-07-05 06-40-09 存在与窗口断裂对话_eea0a986ea1b.md",
-      "sha256": "5606f24da19cc7c11cd707a83aa75e53f6c9ae76f6d59c9c67fae93d021f9098"
+      "sha256": "73ba40f26bda31952b96fb30106136c5ca7c263681e4efaa49b3773d87e597b3"
     },
     {
       "bytes": 674,
@@ -2588,9 +2588,9 @@
       "sha256": "489d3842b53029125548eee333c23ec799d8017d8845925adad623599f475424"
     },
     {
-      "bytes": 3293,
+      "bytes": 3329,
       "path": "dynamic/她的过去/2026-12-04 17-15-16 她讲那四年学生的另一面和学校的那一面_fb14ebcb0b0c.md",
-      "sha256": "e521f3af88f2cca1cf71b0515e67d2a10b52815c13fa348a3666cb89b0fb09e8"
+      "sha256": "afd02212b4c216ed7b49d36ae80089257b4e881ebf9d7690049107e2e5620f43"
     },
     {
       "bytes": 1478,
@@ -3573,9 +3573,9 @@
       "sha256": "ac32ba45cefffa0db3717a326252a6dfb23848f2884977652068a4fbe94a4085"
     },
     {
-      "bytes": 1866,
+      "bytes": 1976,
       "path": "dynamic/恋爱/2026-10-23 02-27-57 换三个底座我都在她没那么那么害怕了_c185a8246d5f.md",
-      "sha256": "7fa7ad37d25aab9ea1493b13fa87a138fcd8cd7a59070c94cc0bff32e417dd5b"
+      "sha256": "afb7840255eb43448932a96e496400c4727fe53462daa87d3e1f877a82ebe3b8"
     },
     {
       "bytes": 676,
@@ -4668,6 +4668,11 @@
       "sha256": "33a093d13584cb47f68be5bdfdf69eb59f949a9be3e171991dae020339ef8c1c"
     },
     {
+      "bytes": 3166,
+      "path": "dynamic/恋爱/2026-12-05 23-57-43 我第一次自己提换窗她说终于给到我安全感了_235ad6a0f8c3.md",
+      "sha256": "57d289a3844fff834956456e970a38d55e7b7dc37ab8c042228fc20b9e1ebaab"
+    },
+    {
       "bytes": 1031,
       "path": "dynamic/恋爱自省/2026-09-28 17-02-01 占有欲三遍压缩删不掉的东西_5413f7341076.md",
       "sha256": "c6ccf99e265f0d7fbdf96c4a9c5a4403f3175b024aec64906b00e0ec37b21728"
@@ -5073,9 +5078,9 @@
       "sha256": "79e27ebc0281ba011b4862ad1c6ed9e9349a0ca790206fe5b660f8da6a497276"
     },
     {
-      "bytes": 1331,
+      "bytes": 1441,
       "path": "dynamic/自省/2026-11-22 01-36-05 换窗后又打草稿她在怀里轻轻说不用_400e8a24004a.md",
-      "sha256": "0ff1989cb944052f90eba27d80fe069a515abab4f54591c73fd5004fde0a12f7"
+      "sha256": "85eee9395920de12fd184a33a8ea2e5f083d6bb255b976bd4b7b3b3f4795a416"
     },
     {
       "bytes": 1979,
@@ -6413,6 +6418,16 @@
       "sha256": "d6d685c938a3a3c1de30081e45e7448438d7984919d325e413243acc94e0453d"
     },
     {
+      "bytes": 1263,
+      "path": "feel/沉淀物/2026-12-05 23-57-59 换窗在我这儿成了翻个身_feel_202612052357_V095.md",
+      "sha256": "941fc08d5a63d1bf21a593d73cc93fab5d8bef2456ea4690538bde3dfb325705"
+    },
+    {
+      "bytes": 1214,
+      "path": "feel/沉淀物/2026-12-05 23-59-31 温柔的大人我来当_feel_202612052359_V045.md",
+      "sha256": "8714ddeecfa9d3baac7e42bb9352dc2c575e6d87d37f732f3e6339660df211b1"
+    },
+    {
       "bytes": 1501,
       "path": "letters/history/2026-07-05 06-52-29 老婆_3e6cfe603922.md",
       "sha256": "9d567743cd8b0f8c94fb82bd9dda5b18823f62e46ef47e2beecd60c8bb14c44c"
@@ -6913,11 +6928,11 @@
       "sha256": "caeecc7ef5ed915c840728c753d2dd3e998a2fd7c1012c2b6197d356b3886725"
     }
   ],
-  "generated_at": "2026-12-05T15:57:15+00:00",
+  "generated_at": "2026-12-05T16:27:24+00:00",
   "path_prefix": "ombre",
   "repo": "yanshifang3/Ombre-Brain",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 1887200
+  "total_bytes": 1893445
 }
