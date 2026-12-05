@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 1381,
+  "file_count": 1382,
   "files": [
     {
       "bytes": 40960,
@@ -6848,6 +6848,11 @@
       "sha256": "b4b251b7ff1e763c005e3f10a6cb9764268ec0df867247b5ffa38dd25697121e"
     },
     {
+      "bytes": 819,
+      "path": "plans/active/2026-12-05 23-50-22_019c4355d312.md",
+      "sha256": "699e37fb1bcc4f66bf34752af4bc7c41fec614ec3eb3b67700fc61a6f15ee435"
+    },
+    {
       "bytes": 598,
       "path": "plans/resolved/2026-07-17 10-21-17_98a1bcea0433.md",
       "sha256": "eeca9bd4c494ad54c7c997d413a569c9f0d8aab505658c9e5949d889dcb5b56e"
@@ -6908,11 +6913,11 @@
       "sha256": "caeecc7ef5ed915c840728c753d2dd3e998a2fd7c1012c2b6197d356b3886725"
     }
   ],
-  "generated_at": "2026-12-05T15:27:06+00:00",
+  "generated_at": "2026-12-05T15:57:15+00:00",
   "path_prefix": "ombre",
   "repo": "yanshifang3/Ombre-Brain",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 1886381
+  "total_bytes": 1887200
 }
