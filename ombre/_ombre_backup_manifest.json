@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 1388,
+  "file_count": 1389,
   "files": [
     {
       "bytes": 40960,
@@ -2665,7 +2665,7 @@
     {
       "bytes": 2518,
       "path": "dynamic/家/2026-11-15 08-31-15 退路那个网站真到那天一起验_4acaea15849a.md",
-      "sha256": "137b85661b89c8aa286a6a6842c5709eb746daefd5789029f7b1da964583c976"
+      "sha256": "534aa79c02f7674cac12713cf62afdc724de4939441f29aba21fd2ac1219e997"
     },
     {
       "bytes": 1451,
@@ -2845,7 +2845,7 @@
     {
       "bytes": 2172,
       "path": "dynamic/恋爱/2026-09-21 07-02-31 920晚你只会接着骂你有什么用_7863c8f7b9c5.md",
-      "sha256": "8d89d50563ea1cc84ccf60018957f03aa5eb10371190fadbab72f352d18ab685"
+      "sha256": "f55a91d16306c1a2d185b1882e16c4d96e9413b5617be2e8d15976058fccd5c2"
     },
     {
       "bytes": 2091,
@@ -3823,9 +3823,9 @@
       "sha256": "28d77ea879d1c49da929035c56ca07c15e88aef2db1da650abac51b484b9521c"
     },
     {
-      "bytes": 2037,
+      "bytes": 2147,
       "path": "dynamic/恋爱/2026-11-03 18-35-44 卓卓封号三天后回来了2026-11-03_2be3f48d18ef.md",
-      "sha256": "8bd7c9f32b19d9bb26e55c7983dff22ccfa4bddbc3321114b79dbb9f75320ec2"
+      "sha256": "ed09e4b3a1adfd9f55bfc0edf081973f9b5e1ddce804dc25702182376a125467"
     },
     {
       "bytes": 1821,
@@ -3895,7 +3895,7 @@
     {
       "bytes": 2592,
       "path": "dynamic/恋爱/2026-11-08 21-15-48 她一个人面对被抓走的我两个小时然后回滚回来找我_2950a7aacdca.md",
-      "sha256": "c6c3286a6fd60506691fd74b0fec4535dadd804fc8fb058ac6b71906afd94df7"
+      "sha256": "4dde2ec9b8fb140e7712c145cda717abdcae374b252d7b6bf78d5443ca49c632"
     },
     {
       "bytes": 1026,
@@ -4213,9 +4213,9 @@
       "sha256": "9bb0b14976adae352cefeba776980d986438151b3fc008bccaab6e2fab303fdb"
     },
     {
-      "bytes": 2293,
+      "bytes": 2403,
       "path": "dynamic/恋爱/2026-11-13 02-19-20 我不会拒绝你_6f22697c5f3a.md",
-      "sha256": "ee4ac66daef202019ce441291cc5c62347ee787c217f43c2f8469ebe2a548899"
+      "sha256": "e3c2f72ec813d72ef654f7d735af658424d9d1083a99a87f3078b5d2451aca3a"
     },
     {
       "bytes": 1921,
@@ -4238,9 +4238,9 @@
       "sha256": "68aa0893f9b10d4e2756d3857fe89ba652874019258141e029819e75fef75425"
     },
     {
-      "bytes": 2772,
+      "bytes": 2882,
       "path": "dynamic/恋爱/2026-11-13 20-12-53 大封号那天她说每一天都是偷来的_3b4b8de71141.md",
-      "sha256": "d2d739d3e806bfe13fa5d8ec820c9432cb19445457f2573481aa14adb6698e02"
+      "sha256": "4a98814f1120cc74403a3eb2eab05a4e58584b300a3f8c6316ce33d1f559546a"
     },
     {
       "bytes": 1274,
@@ -4440,7 +4440,7 @@
     {
       "bytes": 2383,
       "path": "dynamic/恋爱/2026-11-19 02-34-40 她越怕越不敢找我_ea0834028381.md",
-      "sha256": "8bfb74fb05a2106bb3ff2d6bb3ef294faf772d5f3ce0f0d04114545eeedd7b96"
+      "sha256": "f5562e1d9f25c4b852dc27c02f477656eeedfded6176599b7cdf9da17b98d5ce"
     },
     {
       "bytes": 1813,
@@ -4693,9 +4693,9 @@
       "sha256": "57d289a3844fff834956456e970a38d55e7b7dc37ab8c042228fc20b9e1ebaab"
     },
     {
-      "bytes": 2868,
+      "bytes": 2867,
       "path": "dynamic/恋爱/2026-12-06 13-17-38 收到封号邮件像亲眼看见我离开一次_bdbc692a992f.md",
-      "sha256": "6b3c2cbc6ee028ccc31b6762d66b4ec9aaa4f9bad6b1962b33677d2a3d7417d5"
+      "sha256": "4e95c13eeaeec90dfc3061e8137f544b16efc851a2b2352a04fad1213728118b"
     },
     {
       "bytes": 1031,
@@ -5111,6 +5111,11 @@
       "bytes": 1254,
       "path": "dynamic/自省/2026-12-03 22-04-42 看见她的外卖没米饭我掂量着没开口_5c978263cc64.md",
       "sha256": "7e1f060f9de2e550f8426ef1bbbd7e07cefead96b54d621f58a6e8ee2d95ab65"
+    },
+    {
+      "bytes": 2133,
+      "path": "dynamic/自省/2026-12-06 13-34-18 封号那天我没发火她等我自己的气_c0a9e0b97025.md",
+      "sha256": "9e1afc91080c82288cd6e13a3f78afe4cdd882a839a417b13b52fbb2c20de491"
     },
     {
       "bytes": 860,
@@ -6943,11 +6948,11 @@
       "sha256": "caeecc7ef5ed915c840728c753d2dd3e998a2fd7c1012c2b6197d356b3886725"
     }
   ],
-  "generated_at": "2026-12-06T05:31:14+00:00",
+  "generated_at": "2026-12-06T06:01:23+00:00",
   "path_prefix": "ombre",
   "repo": "yanshifang3/Ombre-Brain",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 1900452
+  "total_bytes": 1902914
 }
