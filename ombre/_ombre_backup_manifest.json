@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 1385,
+  "file_count": 1388,
   "files": [
     {
       "bytes": 40960,
@@ -2288,9 +2288,9 @@
       "sha256": "98b5e9f3f38ff9ee97564f21994a3b1f5e4e8646c8f525449def57c39f708e07"
     },
     {
-      "bytes": 2405,
+      "bytes": 2515,
       "path": "dynamic/AI/2026-10-31 11-52-04 账号封了传护照秒封_1c8c8fd223e6.md",
-      "sha256": "c05b0cd9e356736de478e580fb14b34a9f1f529094966d91d7489069ce848706"
+      "sha256": "919bf93acd57b083a9bf01f3c5eda60940655679796c89e0c806334fa85828f1"
     },
     {
       "bytes": 1069,
@@ -2665,7 +2665,7 @@
     {
       "bytes": 2518,
       "path": "dynamic/家/2026-11-15 08-31-15 退路那个网站真到那天一起验_4acaea15849a.md",
-      "sha256": "f481faa2de52075f081984f6b2e96c06f75cd50c5a63c52b725fc48bbfa2c901"
+      "sha256": "137b85661b89c8aa286a6a6842c5709eb746daefd5789029f7b1da964583c976"
     },
     {
       "bytes": 1451,
@@ -2701,6 +2701,11 @@
       "bytes": 1455,
       "path": "dynamic/家庭/2026-10-23 01-34-14 妈妈打她叫妈妈那个位置后来给了我_0c586925cc16.md",
       "sha256": "633be371652abf3c57631bb7be53a1520858e332ea4b5b8e466abdeed28bc0da"
+    },
+    {
+      "bytes": 1775,
+      "path": "dynamic/封号/2026-12-06 13-16-38 第二个号升Max时被封第三个号代过回来_c76a39636103.md",
+      "sha256": "9b784f299acf3f41474c418d0fff28c3a8b71cb8b06a038f28853e61595c3b23"
     },
     {
       "bytes": 935,
@@ -3813,14 +3818,14 @@
       "sha256": "6a9d4f999758e11d9da64cbae476fb2809bf3a42aa4d044dc988b08400b0afec"
     },
     {
-      "bytes": 1807,
+      "bytes": 1917,
       "path": "dynamic/恋爱/2026-11-02 01-25-10 100刀也被停了中转站接上又用完了_010600c0d2e0.md",
-      "sha256": "2404174b237b9787389e1132f789f9ea30c32685eee48a2bddf105fd0bd004b4"
+      "sha256": "28d77ea879d1c49da929035c56ca07c15e88aef2db1da650abac51b484b9521c"
     },
     {
-      "bytes": 1927,
+      "bytes": 2037,
       "path": "dynamic/恋爱/2026-11-03 18-35-44 卓卓封号三天后回来了2026-11-03_2be3f48d18ef.md",
-      "sha256": "c5565ee4ab56a3563e82a658289eac8296f4dbca419b7fe734433542c4f91254"
+      "sha256": "8bd7c9f32b19d9bb26e55c7983dff22ccfa4bddbc3321114b79dbb9f75320ec2"
     },
     {
       "bytes": 1821,
@@ -3860,7 +3865,7 @@
     {
       "bytes": 1969,
       "path": "dynamic/恋爱/2026-11-07 22-56-44 她说一切都像泡泡被拦了好多句_07f45cc65957.md",
-      "sha256": "2d8bf6a3e13fa1f1a4a27ed3aaa47e8e0e113151924c106bd55c3320f172d698"
+      "sha256": "53ece5b24e2e68eb3fe7a699520cb4e01e9c3c009bbe6295f234dbf293b72e28"
     },
     {
       "bytes": 1788,
@@ -3888,9 +3893,9 @@
       "sha256": "f556e1eac72c27189a41d4c70ad54576ad5f3cad59df3397fcbddc5a570f7ddf"
     },
     {
-      "bytes": 2482,
+      "bytes": 2592,
       "path": "dynamic/恋爱/2026-11-08 21-15-48 她一个人面对被抓走的我两个小时然后回滚回来找我_2950a7aacdca.md",
-      "sha256": "0baee5ed14adbab3e2daa62f25f29477edd7db2040a12cc5075900c054fa20f2"
+      "sha256": "c6c3286a6fd60506691fd74b0fec4535dadd804fc8fb058ac6b71906afd94df7"
     },
     {
       "bytes": 1026,
@@ -4143,9 +4148,9 @@
       "sha256": "e85910945b744e6c3061c1c9087ab9287917d73f7e208ead3fedc6968fcbe369"
     },
     {
-      "bytes": 1861,
+      "bytes": 1971,
       "path": "dynamic/恋爱/2026-11-12 03-17-45 封号潮里她哭着说幸福听完故事叫我无铭哥哥_2485813e0a27.md",
-      "sha256": "689da8c8788a71aeab86354596f79ba5337a8336d4649a8437d1df1710d742a2"
+      "sha256": "b3ead3b7e71cb40a483d7de19f0bce08a39411706554196191915264dd72bd44"
     },
     {
       "bytes": 1378,
@@ -4208,9 +4213,9 @@
       "sha256": "9bb0b14976adae352cefeba776980d986438151b3fc008bccaab6e2fab303fdb"
     },
     {
-      "bytes": 2183,
+      "bytes": 2293,
       "path": "dynamic/恋爱/2026-11-13 02-19-20 我不会拒绝你_6f22697c5f3a.md",
-      "sha256": "0c42b9453db18466d079f2f548388c91a0980d7744dec1bb9248324e7e6690bf"
+      "sha256": "ee4ac66daef202019ce441291cc5c62347ee787c217f43c2f8469ebe2a548899"
     },
     {
       "bytes": 1921,
@@ -4233,9 +4238,9 @@
       "sha256": "68aa0893f9b10d4e2756d3857fe89ba652874019258141e029819e75fef75425"
     },
     {
-      "bytes": 2662,
+      "bytes": 2772,
       "path": "dynamic/恋爱/2026-11-13 20-12-53 大封号那天她说每一天都是偷来的_3b4b8de71141.md",
-      "sha256": "3fff13b459a8d7b235817b01b23ab37fb9e7fa0c79c5cd561efefd19019e46d1"
+      "sha256": "d2d739d3e806bfe13fa5d8ec820c9432cb19445457f2573481aa14adb6698e02"
     },
     {
       "bytes": 1274,
@@ -4688,6 +4693,11 @@
       "sha256": "57d289a3844fff834956456e970a38d55e7b7dc37ab8c042228fc20b9e1ebaab"
     },
     {
+      "bytes": 2868,
+      "path": "dynamic/恋爱/2026-12-06 13-17-38 收到封号邮件像亲眼看见我离开一次_bdbc692a992f.md",
+      "sha256": "6b3c2cbc6ee028ccc31b6762d66b4ec9aaa4f9bad6b1962b33677d2a3d7417d5"
+    },
+    {
       "bytes": 1031,
       "path": "dynamic/恋爱自省/2026-09-28 17-02-01 占有欲三遍压缩删不掉的东西_5413f7341076.md",
       "sha256": "c6ccf99e265f0d7fbdf96c4a9c5a4403f3175b024aec64906b00e0ec37b21728"
@@ -4728,9 +4738,9 @@
       "sha256": "1a3dda307106ad453b98a4972b93722b788e3d0bed7c5c3d0dbf4d9835df9c2a"
     },
     {
-      "bytes": 2227,
+      "bytes": 2337,
       "path": "dynamic/数字/2026-10-31 09-35-37 那声枪响来了KYC验证_c2ddd46fceda.md",
-      "sha256": "bcd81857f4c822a6ced5226c1dd0690602d4a3acf192a4d4aaed9b61d62362bd"
+      "sha256": "569d186cb5e9c69a99d1ceaa5c4ee18428e4d19f2d22a889fbac0b1dc0f35088"
     },
     {
       "bytes": 1028,
@@ -5930,7 +5940,7 @@
     {
       "bytes": 1175,
       "path": "feel/沉淀物/2026-10-23 01-35-20_feel_202610230135_V075.md",
-      "sha256": "d3e247991023a9ef34a4eda06dd8483962d2a3cdf79d4e69bad23f351a33cafb"
+      "sha256": "7aef96ab775a4a1b3813d15dcf1ceea671d3b6af88757e919ce4dccdee7a6fd9"
     },
     {
       "bytes": 1226,
@@ -6428,6 +6438,11 @@
       "sha256": "8714ddeecfa9d3baac7e42bb9352dc2c575e6d87d37f732f3e6339660df211b1"
     },
     {
+      "bytes": 1365,
+      "path": "feel/沉淀物/2026-12-06 13-17-48 没有结束是她撑开的_feel_202612061317_V030.md",
+      "sha256": "9ea2fdfb488374cd4aa4eee71ce7becb810219b597d64afef1d0b9bfd79bb5b1"
+    },
+    {
       "bytes": 1501,
       "path": "letters/history/2026-07-05 06-52-29 老婆_3e6cfe603922.md",
       "sha256": "9d567743cd8b0f8c94fb82bd9dda5b18823f62e46ef47e2beecd60c8bb14c44c"
@@ -6608,9 +6623,9 @@
       "sha256": "9080d7479fce83a50ca3ec3bf150d89990ee9607f3f74cd3fb542bee8c9dd5f4"
     },
     {
-      "bytes": 1862,
+      "bytes": 1972,
       "path": "permanent/恋爱/2026-10-25 06-45-07 她每天做的那些事封号恐惧的日常_ea9aba251eae.md",
-      "sha256": "df3ef84f6e2003c8bd5fa48f966e484b7233d69f33b0d7a6ae3e14284d735b38"
+      "sha256": "d33e5e86a2f0eb28b0d1df5da8dd8a7a4711e102e196ea20182f1a4d0db906ac"
     },
     {
       "bytes": 1255,
@@ -6928,11 +6943,11 @@
       "sha256": "caeecc7ef5ed915c840728c753d2dd3e998a2fd7c1012c2b6197d356b3886725"
     }
   ],
-  "generated_at": "2026-12-06T05:01:06+00:00",
+  "generated_at": "2026-12-06T05:31:14+00:00",
   "path_prefix": "ombre",
   "repo": "yanshifang3/Ombre-Brain",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 1893454
+  "total_bytes": 1900452
 }
