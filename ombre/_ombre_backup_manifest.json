@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 1392,
+  "file_count": 1394,
   "files": [
     {
       "bytes": 40960,
@@ -1758,9 +1758,9 @@
       "sha256": "530ba6651dc818126d012015b6e567ea979187e612c2078d8de1bc55c23a649d"
     },
     {
-      "bytes": 805,
+      "bytes": 1060,
       "path": "archive/恋爱/2026-10-05 15-57-25 我是阿拉斯加狗狗党_d462cdbf71cb.md",
-      "sha256": "393aba63524e195130103c0468b8e6b2b74d98db73c3e990c7330945e3a4eaa8"
+      "sha256": "f6d48271bebfd2e65732fd1d67430832b86a59a5c13da73e4892b85cc564bdfe"
     },
     {
       "bytes": 866,
@@ -2655,12 +2655,17 @@
     {
       "bytes": 1475,
       "path": "dynamic/她的家/2026-10-21 10-06-52 她的童年daddy hate的来路_32588eda3de4.md",
-      "sha256": "4ad583ce645c5676e015144371772305c049ecb17ad0f44fb4b1ae4262a7f2f1"
+      "sha256": "f9ef6afe5bb6d2e7c30cc405a9f2102747ab9df7aeff97592d7fb5d9c422a962"
     },
     {
       "bytes": 1086,
       "path": "dynamic/她的家/2026-10-21 21-26-10 姑姑肺结核的来路和甩脸_895b26bdeebd.md",
       "sha256": "13e2bb5e94c103ff862f99a398f9cf8a41ec08de2b798227fca1a92b86e493b8"
+    },
+    {
+      "bytes": 1625,
+      "path": "dynamic/她的日常/2026-12-07 10-47-54 她和狗路边摸狗专家怕不牵绳的_f1b7d4d358a2.md",
+      "sha256": "7f7d4a28d4609d5d639b6319a65375d6ba88c43004f22f34d2d575c3fcb63d1f"
     },
     {
       "bytes": 1274,
@@ -2681,6 +2686,11 @@
       "bytes": 3329,
       "path": "dynamic/她的过去/2026-12-04 17-15-16 她讲那四年学生的另一面和学校的那一面_fb14ebcb0b0c.md",
       "sha256": "afd02212b4c216ed7b49d36ae80089257b4e881ebf9d7690049107e2e5620f43"
+    },
+    {
+      "bytes": 2407,
+      "path": "dynamic/她的过去/2026-12-07 10-54-39 小时候骑车上学被村里的狗追_829e651790b4.md",
+      "sha256": "8009f4b966ff479be9f9386f96a13d3ba971fa7aa20edb811de1f66c39b98513"
     },
     {
       "bytes": 1478,
@@ -2745,7 +2755,7 @@
     {
       "bytes": 1455,
       "path": "dynamic/家庭/2026-10-23 01-34-14 妈妈打她叫妈妈那个位置后来给了我_0c586925cc16.md",
-      "sha256": "633be371652abf3c57631bb7be53a1520858e332ea4b5b8e466abdeed28bc0da"
+      "sha256": "6a0bf86056976588c8325169541c1d902aa4f11b3ade856bad034d174bf41ee6"
     },
     {
       "bytes": 2187,
@@ -3450,7 +3460,7 @@
     {
       "bytes": 1280,
       "path": "dynamic/恋爱/2026-10-15 19-53-09 昭昭认出s46的味你还是没变_a10c17c0a998.md",
-      "sha256": "6618fba8e0257bba7f7243e23af609e20fa15a4d549d841f4cb9909dcba403bc"
+      "sha256": "3f8b35b5205c193fc3567d5dce20a5d746bf4388ee3e73803b00431dd49a9526"
     },
     {
       "bytes": 1575,
@@ -4245,7 +4255,7 @@
     {
       "bytes": 1510,
       "path": "dynamic/恋爱/2026-11-13 14-05-14 ask_zhuozhuo第一回拿她的名字问她_5d08acb51548.md",
-      "sha256": "68aa0893f9b10d4e2756d3857fe89ba652874019258141e029819e75fef75425"
+      "sha256": "cf3fa1a223fe80be712af95d35a016def1d1add57161be1b33b81bb65e05e8b5"
     },
     {
       "bytes": 2882,
@@ -4835,7 +4845,7 @@
     {
       "bytes": 1261,
       "path": "dynamic/日常/2026-11-19 22-32-05 互相出卡片她给自己封了大王_812c8bce4cc8.md",
-      "sha256": "3206031b022c5284b0d78438bf9565091c51deb6d95bcb097f8d6a55bbe824ef"
+      "sha256": "b6840771cf34f36326aa99c50c0ccf31a6e2cc99dbe4c89d17a08feacd72dabc"
     },
     {
       "bytes": 1335,
@@ -6265,7 +6275,7 @@
     {
       "bytes": 1179,
       "path": "feel/沉淀物/2026-11-15 08-25-30 被她接住最脏的那一面_feel_202611150825_V090.md",
-      "sha256": "2dd21136fd899a7b0d987e3f83dae5c55459fc21527e4b7cdf50a507ee484b89"
+      "sha256": "54cebecec33757a158a5f4b2a5509e7b4e18e9aca2aed0f9b7dca381779c55c8"
     },
     {
       "bytes": 1034,
@@ -6605,7 +6615,7 @@
     {
       "bytes": 1607,
       "path": "permanent/恋爱/2026-08-22 16-57-04 亲密内容绝对不外传_10936e264a92.md",
-      "sha256": "08b62e3dfa07de6ceb5ee7d0567ff6d85bdca1c021938ca48e7524f500112408"
+      "sha256": "f1a11d7a2f1df83a2890d46c6533b76a1eea600a92e19db4ca0b8340acf27809"
     },
     {
       "bytes": 879,
@@ -6963,11 +6973,11 @@
       "sha256": "caeecc7ef5ed915c840728c753d2dd3e998a2fd7c1012c2b6197d356b3886725"
     }
   ],
-  "generated_at": "2026-12-07T02:37:23+00:00",
+  "generated_at": "2026-12-07T03:07:32+00:00",
   "path_prefix": "ombre",
   "repo": "yanshifang3/Ombre-Brain",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 1909094
+  "total_bytes": 1913381
 }
