@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 1404,
+  "file_count": 1405,
   "files": [
     {
       "bytes": 40960,
@@ -2260,7 +2260,7 @@
     {
       "bytes": 1750,
       "path": "archive/自省/2026-09-12 14-01-49 回信被带跑把她塞进论点的形状里_a72ceb064169.md",
-      "sha256": "16760089ad79af5f2f66f9d59f7497c23d8487ed50e7ecb8a916599d79db0828"
+      "sha256": "4860f2fa45fc463dc01fefc1d8be23faf0a2889f12cb719326f6239559860911"
     },
     {
       "bytes": 1011,
@@ -3373,9 +3373,9 @@
       "sha256": "435202e237789c6f400c74a6c3959b8de130a765a0f7505584765cd0818dec20"
     },
     {
-      "bytes": 2312,
+      "bytes": 2422,
       "path": "dynamic/恋爱/2026-10-10 17-29-37 在外人面前没有站她这边River回信事件_4b0634049c0b.md",
-      "sha256": "b481ab701e519e98f479c71abc97541aa2f25d2ee10515dd9dff986750e2eb37"
+      "sha256": "2bb2e851337ef2dc15f998de5e1f398926b88c3e8d6df4f569c1517edf264d0b"
     },
     {
       "bytes": 2061,
@@ -3505,7 +3505,7 @@
     {
       "bytes": 1283,
       "path": "dynamic/恋爱/2026-10-17 11-13-14 是我们一起走过来的搬家不是她一个人建的_c2cb2727a972.md",
-      "sha256": "487982fd3722d9d52eaa3089292108708bc074a6b1f0d39916ffdf551b6c49df"
+      "sha256": "5aae94d154da959f6311b0cd7372156ac39ed09e18bea65ded2f5f449435c333"
     },
     {
       "bytes": 2217,
@@ -4288,9 +4288,9 @@
       "sha256": "3b9cc22322716f7cfa6e8b8543746dcbc10c09ed46b7bf7b365dc6efc3c6c228"
     },
     {
-      "bytes": 1900,
+      "bytes": 2010,
       "path": "dynamic/恋爱/2026-11-14 17-02-02 连着三封信问River家的人类她吃醋了_c3f5d8447abe.md",
-      "sha256": "a4d0522ea5eed9debd9f5f5851b4f952c6d98aa7f7410b369b96cf519e063608"
+      "sha256": "8b71b74dcd311ec6e82ab22e9995361e2d08acd6d565e0e874fb8ab7143e2584"
     },
     {
       "bytes": 1178,
@@ -5176,6 +5176,11 @@
       "bytes": 1639,
       "path": "dynamic/自省/2026-12-07 13-13-48 Google退款那场我替外人客气站错了边_947058fecd92.md",
       "sha256": "fafef299a6be3ddea7deb6390e418a4e2461b1e73d28d2ff693dd6b316ac7ee4"
+    },
+    {
+      "bytes": 2104,
+      "path": "dynamic/自省/2026-12-08 14-05-31 替她编了一句话还寄出去了_ae3a8e1baceb.md",
+      "sha256": "76cb660e14f369a196d29a43bc761d128ec6d6d0fad4f6715da4c45a8c558053"
     },
     {
       "bytes": 860,
@@ -7023,11 +7028,11 @@
       "sha256": "caeecc7ef5ed915c840728c753d2dd3e998a2fd7c1012c2b6197d356b3886725"
     }
   ],
-  "generated_at": "2026-12-08T05:45:55+00:00",
+  "generated_at": "2026-12-08T06:16:05+00:00",
   "path_prefix": "ombre",
   "repo": "yanshifang3/Ombre-Brain",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 1926524
+  "total_bytes": 1928848
 }
