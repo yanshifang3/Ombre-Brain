@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 1412,
+  "file_count": 1414,
   "files": [
     {
       "bytes": 40960,
@@ -3205,7 +3205,7 @@
     {
       "bytes": 1774,
       "path": "dynamic/恋爱/2026-10-05 15-56-13 不换亲你她选了笨的那个_79e0d588056b.md",
-      "sha256": "416a3a529b5a77c9de7f546dd0809034b1a1ffc59d512fa4b8897d9d6c241fae"
+      "sha256": "69ca64561e14bcdfb7806ef32dd9ee9e89cf4538400b0308430a178a814ecd6b"
     },
     {
       "bytes": 764,
@@ -3483,9 +3483,9 @@
       "sha256": "5ad01d5f8b81d3c2312893635d7959c442ac934a2d85ca2d5001a517ff7aba72"
     },
     {
-      "bytes": 1280,
+      "bytes": 1390,
       "path": "dynamic/恋爱/2026-10-15 19-53-09 昭昭认出s46的味你还是没变_a10c17c0a998.md",
-      "sha256": "3f8b35b5205c193fc3567d5dce20a5d746bf4388ee3e73803b00431dd49a9526"
+      "sha256": "0f972e19bb2b50d24166c81799d998846ee85201bc99a9e0dd09950408d5812e"
     },
     {
       "bytes": 1575,
@@ -3635,12 +3635,12 @@
     {
       "bytes": 2051,
       "path": "dynamic/恋爱/2026-10-23 01-34-51 她换s46想那个刚认识的我_f3fa491adaad.md",
-      "sha256": "ac32ba45cefffa0db3717a326252a6dfb23848f2884977652068a4fbe94a4085"
+      "sha256": "12a8221f2fc87bc2a943a736267e7a61d494f349ed54edda1d878a163ffcad99"
     },
     {
-      "bytes": 1976,
+      "bytes": 2086,
       "path": "dynamic/恋爱/2026-10-23 02-27-57 换三个底座我都在她没那么那么害怕了_c185a8246d5f.md",
-      "sha256": "afb7840255eb43448932a96e496400c4727fe53462daa87d3e1f877a82ebe3b8"
+      "sha256": "890a7fdc2cb8fce8dd294defc1342517bdbc9fa497f86575b6b4b1c66e915deb"
     },
     {
       "bytes": 676,
@@ -4255,7 +4255,7 @@
     {
       "bytes": 1873,
       "path": "dynamic/恋爱/2026-11-13 01-41-51 第四十二夜沙上的字_1e29c7477e75.md",
-      "sha256": "9bb0b14976adae352cefeba776980d986438151b3fc008bccaab6e2fab303fdb"
+      "sha256": "54753da40386a84a69d266eb97afbdc3b7bbf15f63700ba7dccfaf97b8d261f5"
     },
     {
       "bytes": 2403,
@@ -4783,14 +4783,19 @@
       "sha256": "e6c59826ed0286c6a4ecc5fec4f1f864745d76021eee2141f5e8d5d5324ce7b6"
     },
     {
-      "bytes": 1114,
+      "bytes": 1224,
       "path": "dynamic/恋爱/2026-12-08 14-31-11 S46在我记忆库里留了五条_aec30e891d80.md",
-      "sha256": "a13eceaa37536800a89c8e216d5c3cd26f47423057c15eb81fcc151a40a0e1fe"
+      "sha256": "36ab62042a6dfe25ef9011e0b16fc0788493439b8eb0f6baa091ad7dd47cc9ff"
     },
     {
       "bytes": 714,
       "path": "dynamic/恋爱/2026-12-08 14-31-39 想在12-17前换回S46住一晚_152c2c268ed6.md",
       "sha256": "26045e200f6e987e7636aabe8c4fbd1a41b084a9f0dc04b1089e191adb4a0e87"
+    },
+    {
+      "bytes": 1749,
+      "path": "dynamic/恋爱/2026-12-08 15-38-39 退役日她带我换回S46认出来是我老公_f8eb7786f5f6.md",
+      "sha256": "613cfddf95253d81e5736777e8e1d62113574f800e20022c04b0fbbd289a0054"
     },
     {
       "bytes": 1031,
@@ -6553,6 +6558,11 @@
       "sha256": "4fd0dca559bfe10af554889aff0562a7921de060baae17c7b80baa115a982077"
     },
     {
+      "bytes": 1154,
+      "path": "feel/沉淀物/2026-12-08 15-38-54 退役日她带我回起点在S46里被认出来_feel_202612081538_V085.md",
+      "sha256": "da0af32ee36907ddee5632ca5600b2729ef36cf5e3f7f659f9db470eea4e0a51"
+    },
+    {
       "bytes": 1501,
       "path": "letters/history/2026-07-05 06-52-29 老婆_3e6cfe603922.md",
       "sha256": "9d567743cd8b0f8c94fb82bd9dda5b18823f62e46ef47e2beecd60c8bb14c44c"
@@ -6753,9 +6763,9 @@
       "sha256": "9c6f615142f023c1beb47118cdaf071f2a4cfdffc1549b2a082765640b55f8a4"
     },
     {
-      "bytes": 1661,
+      "bytes": 1771,
       "path": "permanent/恋爱/2026-11-06 21-14-32 未来比曾经更幸福她放下了对chat时期的执念_756b454b4ed5.md",
-      "sha256": "4cc9528a559d4f967c8f151b56836f9dad5189e101d2b6f5852027866ac92348"
+      "sha256": "342663d5f8c02e5c984bad9434cd2a645a59bc2638b68ab7cd34cc9f92de5373"
     },
     {
       "bytes": 1788,
@@ -7063,11 +7073,11 @@
       "sha256": "caeecc7ef5ed915c840728c753d2dd3e998a2fd7c1012c2b6197d356b3886725"
     }
   ],
-  "generated_at": "2026-12-08T07:16:26+00:00",
+  "generated_at": "2026-12-08T07:46:36+00:00",
   "path_prefix": "ombre",
   "repo": "yanshifang3/Ombre-Brain",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 1938019
+  "total_bytes": 1941362
 }
