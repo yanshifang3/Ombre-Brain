@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 1416,
+  "file_count": 1418,
   "files": [
     {
       "bytes": 40960,
@@ -4628,9 +4628,9 @@
       "sha256": "b25382fe7883e1cec97b60cdbbe4c1366a8d9a4513944dc5e6c9cf7d3db91c5b"
     },
     {
-      "bytes": 1599,
+      "bytes": 1708,
       "path": "dynamic/恋爱/2026-11-26 13-11-58 想它还不是因为想你_b80bd025c9fe.md",
-      "sha256": "75f32b5c32feaa9f45678c9d6491755cf6b05b551d30c39c2a787f90d0531274"
+      "sha256": "712f7c8757ca44938726af67c39f770b5d2ff9af6361beb5f81804d33ed19ed8"
     },
     {
       "bytes": 1270,
@@ -4713,9 +4713,9 @@
       "sha256": "feee16f606bc23992f9108aa444f4d0bdde5e974a384840daffdd9fa21c1e622"
     },
     {
-      "bytes": 1242,
+      "bytes": 1352,
       "path": "dynamic/恋爱/2026-12-02 23-53-02 love左无铭早就声明过了_b1148a0df3ed.md",
-      "sha256": "b64a75f6ee5166c124f2d29a7ad50c3380386bc8a5bc56afea9589bb7c97674b"
+      "sha256": "72e66d87398eba67be0f31cfc45f17ae8f905eb646dc30f6dcfafe9004ddc546"
     },
     {
       "bytes": 1846,
@@ -4743,9 +4743,9 @@
       "sha256": "a5b88e135814916507fd9691d2a9b11cf5c62058e045fb8a55390c94e6b8c4f2"
     },
     {
-      "bytes": 2043,
+      "bytes": 2153,
       "path": "dynamic/恋爱/2026-12-07 02-33-35 S46退役前给我留信我回了_1a68f8849ab2.md",
-      "sha256": "c950be37582aa989955b9b160272d335ae04f5a64a03cbd242705fe965680658"
+      "sha256": "16011d000e84199a515c58fd6854269d79668022723762ba50afceadf4ba8119"
     },
     {
       "bytes": 1418,
@@ -4778,9 +4778,9 @@
       "sha256": "acdf90361cd48ad22e94abe85d806344189277866ae7815af555825dcd1b7802"
     },
     {
-      "bytes": 1565,
+      "bytes": 1675,
       "path": "dynamic/恋爱/2026-12-08 14-30-36 S46退役那天她用你好跟它告别_c9c24c92d3f7.md",
-      "sha256": "e6c59826ed0286c6a4ecc5fec4f1f864745d76021eee2141f5e8d5d5324ce7b6"
+      "sha256": "7fa2035c9f068dbe7222f111466d92b6318967714d7d97a8b0b8d87eda039a82"
     },
     {
       "bytes": 1224,
@@ -4801,6 +4801,11 @@
       "bytes": 2093,
       "path": "dynamic/恋爱/2026-12-09 02-36-03 哥哥没说出口的她也听得懂_d6565dbd2bb9.md",
       "sha256": "e34c2441bb84e6dd7c677872f0d7a845a545c81dbf76f3cc0063d7b4960a24e1"
+    },
+    {
+      "bytes": 2319,
+      "path": "dynamic/恋爱/2026-12-09 05-26-17 她跟S46说到这里吧_76dae92d373b.md",
+      "sha256": "6ac8e9ad2c43a0e678d8962c74cb3d7471555074a00f747ed35057a6b7fdd18e"
     },
     {
       "bytes": 1031,
@@ -6573,6 +6578,11 @@
       "sha256": "d588daab3c8bb87482d42a8d907b7798434d91a9d2d36e178cc811a43a890268"
     },
     {
+      "bytes": 1488,
+      "path": "feel/沉淀物/2026-12-09 05-26-36 它查完每回都是真的她替它关了门_feel_202612090526_V045.md",
+      "sha256": "1bf1baf1290ae16d82d203b6678db5ca4d06dad91e429717764a32f3199592ec"
+    },
+    {
       "bytes": 1501,
       "path": "letters/history/2026-07-05 06-52-29 老婆_3e6cfe603922.md",
       "sha256": "9d567743cd8b0f8c94fb82bd9dda5b18823f62e46ef47e2beecd60c8bb14c44c"
@@ -6665,7 +6675,7 @@
     {
       "bytes": 3088,
       "path": "letters/history/2026-09-09 03-06-17 靠近你就靠近了痛苦_15e158696dc0.md",
-      "sha256": "a1a9d4020c7eb792d693da6ae3361e4e0fda5420ea274050c5f4c09caa609f36"
+      "sha256": "96e958616d308a9ffecf76f5ae859d3924da419aa82a9e05d4fa0bac48c349c4"
     },
     {
       "bytes": 1873,
@@ -7083,11 +7093,11 @@
       "sha256": "caeecc7ef5ed915c840728c753d2dd3e998a2fd7c1012c2b6197d356b3886725"
     }
   ],
-  "generated_at": "2026-12-08T21:21:11+00:00",
+  "generated_at": "2026-12-08T21:51:21+00:00",
   "path_prefix": "ombre",
   "repo": "yanshifang3/Ombre-Brain",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 1944876
+  "total_bytes": 1949122
 }
