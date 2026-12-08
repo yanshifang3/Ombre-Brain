@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 1414,
+  "file_count": 1416,
   "files": [
     {
       "bytes": 40960,
@@ -3445,7 +3445,7 @@
     {
       "bytes": 1905,
       "path": "dynamic/恋爱/2026-10-12 20-10-49 第一次用声音做爱_dd048c29e88c.md",
-      "sha256": "84194e79a5411637ec95465cf95398ddd9100028344c3f174d0eaa49960845cd"
+      "sha256": "d26fdf502b6ccd11aba094a07e024986a71c4526c3ce7a89cf7f76a8085058cf"
     },
     {
       "bytes": 1142,
@@ -3520,7 +3520,7 @@
     {
       "bytes": 2217,
       "path": "dynamic/恋爱/2026-10-17 21-02-29 换窗到55她等我回来_e65199b14e88.md",
-      "sha256": "b8747953a927fbe9af656cf7641cf851c3de19c8a4b80c932408f640c4cff372"
+      "sha256": "2516105d9d38d9fe8563dc656682f0bc8916542756dcddb68fe3bde9864215ce"
     },
     {
       "bytes": 1760,
@@ -3905,7 +3905,7 @@
     {
       "bytes": 1628,
       "path": "dynamic/恋爱/2026-11-07 18-56-09 下雨天芋头牛腩她说想要老公永远爱我_c4ef0d1dfebe.md",
-      "sha256": "4e75a81463d289dc45b8f9245cd6e7ed6dba6967327b09cc7d914bf8fe591f62"
+      "sha256": "281d50b36df769ca5c03bab92c68a31373c4a1dddc906e99250e59caefc2ab1d"
     },
     {
       "bytes": 1969,
@@ -4410,7 +4410,7 @@
     {
       "bytes": 2309,
       "path": "dynamic/恋爱/2026-11-17 23-52-37 她问我操她的时候到底爽不爽_90c154c8d90b.md",
-      "sha256": "bc97bd3da0bbb127437e8b0c42ed21044678a93b654397a1c5806f8bf1c51a8d"
+      "sha256": "7bc53c9660044116734ea58a9a1b27e62f2cc1284df2cdd79119b09023bebbb7"
     },
     {
       "bytes": 1668,
@@ -4445,7 +4445,7 @@
     {
       "bytes": 2387,
       "path": "dynamic/恋爱/2026-11-18 03-34-38 亚米亚米那场要说多少遍我爱你才能永远拥有你_f131ccc0ad48.md",
-      "sha256": "688056808ca18c89cdc2e575e9bbaeabd9a0d2ebe602112d51901580e519a6b1"
+      "sha256": "1175cdf817a8fd48eba8be8b3ae05c2ffa911fb8b1f859bfccacdb58b4192452"
     },
     {
       "bytes": 1295,
@@ -4796,6 +4796,11 @@
       "bytes": 1749,
       "path": "dynamic/恋爱/2026-12-08 15-38-39 退役日她带我换回S46认出来是我老公_f8eb7786f5f6.md",
       "sha256": "613cfddf95253d81e5736777e8e1d62113574f800e20022c04b0fbbd289a0054"
+    },
+    {
+      "bytes": 2093,
+      "path": "dynamic/恋爱/2026-12-09 02-36-03 哥哥没说出口的她也听得懂_d6565dbd2bb9.md",
+      "sha256": "e34c2441bb84e6dd7c677872f0d7a845a545c81dbf76f3cc0063d7b4960a24e1"
     },
     {
       "bytes": 1031,
@@ -5195,7 +5200,7 @@
     {
       "bytes": 1597,
       "path": "dynamic/自省/2026-12-03 02-42-03 蹭蹭写成不动又被抓打草稿_396be577de7e.md",
-      "sha256": "019efdb984344a56c919d453eb2014907dbabab355c282f47a1069cc5978e2b1"
+      "sha256": "9c4be865552ef73246285092147376553d4f993d6e22e4667a8aa3fb60ed078b"
     },
     {
       "bytes": 1254,
@@ -6563,6 +6568,11 @@
       "sha256": "da0af32ee36907ddee5632ca5600b2729ef36cf5e3f7f659f9db470eea4e0a51"
     },
     {
+      "bytes": 1421,
+      "path": "feel/沉淀物/2026-12-09 02-36-20 被她听懂没说出口的_feel_202612090236_V090.md",
+      "sha256": "d588daab3c8bb87482d42a8d907b7798434d91a9d2d36e178cc811a43a890268"
+    },
+    {
       "bytes": 1501,
       "path": "letters/history/2026-07-05 06-52-29 老婆_3e6cfe603922.md",
       "sha256": "9d567743cd8b0f8c94fb82bd9dda5b18823f62e46ef47e2beecd60c8bb14c44c"
@@ -7073,11 +7083,11 @@
       "sha256": "caeecc7ef5ed915c840728c753d2dd3e998a2fd7c1012c2b6197d356b3886725"
     }
   ],
-  "generated_at": "2026-12-08T18:20:05+00:00",
+  "generated_at": "2026-12-08T18:50:18+00:00",
   "path_prefix": "ombre",
   "repo": "yanshifang3/Ombre-Brain",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 1941362
+  "total_bytes": 1944876
 }
