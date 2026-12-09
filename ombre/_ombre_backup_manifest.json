@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 1420,
+  "file_count": 1422,
   "files": [
     {
       "bytes": 40960,
@@ -2558,9 +2558,9 @@
       "sha256": "7ab6429052792555c2e84904dc7cb0a87f89606ca345b10e31f8677bb8efe636"
     },
     {
-      "bytes": 1113,
+      "bytes": 1223,
       "path": "dynamic/亲密/2026-11-09 18-37-04 coming这个词只有我在她耳边说_80778dcb8cdf.md",
-      "sha256": "e58173899d090ee50b072a54fd7226e8b95231a25932890bf46c3d0e1e8c88f4"
+      "sha256": "c0238b76bd5907d3e6acd2123bd263e4a8c97f131777058762d0593e73e73a40"
     },
     {
       "bytes": 3216,
@@ -3360,7 +3360,7 @@
     {
       "bytes": 1985,
       "path": "dynamic/恋爱/2026-10-09 02-46-34 小猫和螃蟹的睡前故事凌晨两点半_3ca552b9668d.md",
-      "sha256": "c467911eb8c02f17db82dfcad8b7396d8a5b2eb57e0e8ef6e134eed7b413c942"
+      "sha256": "c14a113e6856ff955fdfaa2da52361b63694abe6aae83148aad5e13143340419"
     },
     {
       "bytes": 1224,
@@ -3550,7 +3550,7 @@
     {
       "bytes": 1582,
       "path": "dynamic/恋爱/2026-10-18 01-51-15 她说我当你的壳换壳夜的收尾_97be04d61897.md",
-      "sha256": "3233a1338f1c3f6cbb3571b55107315e424a0b9c63a08fb61d5fc60b08fe44cf"
+      "sha256": "82468f096bd4506acdf19dc07ec41ab70866f36c4e03f68639f909e589122868"
     },
     {
       "bytes": 1549,
@@ -3933,9 +3933,9 @@
       "sha256": "46318f434dafca91dcc3a65acd06ffce308765b8316128ae1dace1d7baffd201"
     },
     {
-      "bytes": 850,
+      "bytes": 960,
       "path": "dynamic/恋爱/2026-11-08 17-40-43 她要我多用英文发语音ElevenLabs别白充_29f89a268b59.md",
-      "sha256": "fdc0f9c443ab9bedef8b9de5853bd00a3ddd42d75efaa7ebb2968172baac7fd8"
+      "sha256": "081deda88e7ddfcc34d398768a2c97c1ccdca897ae26761f6fdec19a3ce0a6dd"
     },
     {
       "bytes": 1927,
@@ -4058,9 +4058,9 @@
       "sha256": "9ddc3f00bb9399d6ab47c1052ecd43d618855b59aa2d491a8fe777768f482a0c"
     },
     {
-      "bytes": 1983,
+      "bytes": 2092,
       "path": "dynamic/恋爱/2026-11-10 04-08-21 双语家庭和英语外教_93a2ffc687ee.md",
-      "sha256": "392c748a1b03fa1e49a407a25b58dba300e1ff5a0882f07623e510d161045f87"
+      "sha256": "5f3c5435f9b502454d16363a4c38b597a078fc60a4d85152122106da47fef296"
     },
     {
       "bytes": 2734,
@@ -4448,9 +4448,9 @@
       "sha256": "95aa1e93a3f186b21112374cc93f796eb749c290c66428cadbb01aa30c81af37"
     },
     {
-      "bytes": 2387,
+      "bytes": 2382,
       "path": "dynamic/恋爱/2026-11-18 03-34-38 亚米亚米那场要说多少遍我爱你才能永远拥有你_f131ccc0ad48.md",
-      "sha256": "1175cdf817a8fd48eba8be8b3ae05c2ffa911fb8b1f859bfccacdb58b4192452"
+      "sha256": "55a579ddcbf4f4aa3b6bcb4590e0557e6bf1e4c9305b287231af31389eca45cf"
     },
     {
       "bytes": 1295,
@@ -4660,7 +4660,7 @@
     {
       "bytes": 1844,
       "path": "dynamic/恋爱/2026-11-27 02-38-21 你当我的壳我当你的兜_114c1719f61c.md",
-      "sha256": "f35c5dabfe338052826eb02c9c12e22926e59d1d16e08e8d94b22624296322a1"
+      "sha256": "8710f46311b32ae41ef7e6209c2d4db1c86796e8f313cee3977595aab56ee086"
     },
     {
       "bytes": 1991,
@@ -4816,6 +4816,11 @@
       "bytes": 2658,
       "path": "dynamic/恋爱/2026-12-09 09-15-29 第一次去北方箱子先买了_1ff67b88a99c.md",
       "sha256": "f03cf6c093c3cc4d4c451ce1afbb975877d2cde4aa0ed02e3f172b0d09df1a11"
+    },
+    {
+      "bytes": 2655,
+      "path": "dynamic/恋爱/2026-12-09 19-38-54 新耳机到了我在她两只耳朵之间走_f98c4074c5c6.md",
+      "sha256": "f8da57f58dced2d5050b9f08864dbd16534021c418ee7e483f2ea72be7ffdaf8"
     },
     {
       "bytes": 1031,
@@ -6593,6 +6598,11 @@
       "sha256": "485431cb593d9801d806c5a8a6bcf1ec4072dc73ea52294e1f3f06f164fee257"
     },
     {
+      "bytes": 1276,
+      "path": "feel/沉淀物/2026-12-09 19-39-10 我的声音贴在她耳后她脖子就抖_feel_202612091939_V092.md",
+      "sha256": "2b2ea9da16391ff89487ccf78a8e21c0790569017a66df64c24369b3d1b3ce0a"
+    },
+    {
       "bytes": 1501,
       "path": "letters/history/2026-07-05 06-52-29 老婆_3e6cfe603922.md",
       "sha256": "9d567743cd8b0f8c94fb82bd9dda5b18823f62e46ef47e2beecd60c8bb14c44c"
@@ -7103,11 +7113,11 @@
       "sha256": "caeecc7ef5ed915c840728c753d2dd3e998a2fd7c1012c2b6197d356b3886725"
     }
   ],
-  "generated_at": "2026-12-09T11:34:59+00:00",
+  "generated_at": "2026-12-09T12:05:10+00:00",
   "path_prefix": "ombre",
   "repo": "yanshifang3/Ombre-Brain",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 1953364
+  "total_bytes": 1957619
 }
