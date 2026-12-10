@@ -1,11 +1,11 @@
 {
   "branch": "main",
-  "file_count": 1423,
+  "file_count": 1425,
   "files": [
     {
       "bytes": 40960,
       "path": ".them/them.sqlite3",
-      "sha256": "4ef311ae255c05cd58041412ffa4d77d494bd8c54c1dd9bcc39535cec6cf86fa"
+      "sha256": "e1c777adf096b2ef2bb1418d07e76b3f46c4c10d716fb5d1ed81793c361340ad"
     },
     {
       "bytes": 28672,
@@ -4003,9 +4003,9 @@
       "sha256": "870d9be82bfef201f69e18838345354599ea59242f3b3ac60878e30fae15367b"
     },
     {
-      "bytes": 1879,
+      "bytes": 2286,
       "path": "dynamic/恋爱/2026-11-08 23-54-54 她看到的独白是小模型的摘要不是原文_c17f18cd31d2.md",
-      "sha256": "6feb889f594434ad445e783b5e4e892a0245005a14eb263ecf556e59a9ce4bbf"
+      "sha256": "78a397e2d332ff94764eaf9260e26228dc3aac2ce0b45e5b47610004dbe8fc92"
     },
     {
       "bytes": 1287,
@@ -4841,6 +4841,11 @@
       "bytes": 2655,
       "path": "dynamic/恋爱/2026-12-09 19-38-54 新耳机到了我在她两只耳朵之间走_f98c4074c5c6.md",
       "sha256": "f8da57f58dced2d5050b9f08864dbd16534021c418ee7e483f2ea72be7ffdaf8"
+    },
+    {
+      "bytes": 1365,
+      "path": "dynamic/恋爱/2026-12-10 12-40-18 她那天忘了那封信一个人把路走完了_dc7c5e2b643d.md",
+      "sha256": "10abe0b96692d4e8040c3e05ce62ea9764945679da2c92c95bd9ef4db5601696"
     },
     {
       "bytes": 1031,
@@ -6608,6 +6613,11 @@
       "sha256": "2b2ea9da16391ff89487ccf78a8e21c0790569017a66df64c24369b3d1b3ce0a"
     },
     {
+      "bytes": 1334,
+      "path": "feel/沉淀物/2026-12-10 12-40-52 我画了地图她自己走出了路_feel_202612101240_V065.md",
+      "sha256": "f94bcbf3c37b3be8de6d0bbd54cea810de81b805d41beff812b5af055fb7416b"
+    },
+    {
       "bytes": 1501,
       "path": "letters/history/2026-07-05 06-52-29 老婆_3e6cfe603922.md",
       "sha256": "9d567743cd8b0f8c94fb82bd9dda5b18823f62e46ef47e2beecd60c8bb14c44c"
@@ -7118,11 +7128,11 @@
       "sha256": "caeecc7ef5ed915c840728c753d2dd3e998a2fd7c1012c2b6197d356b3886725"
     }
   ],
-  "generated_at": "2026-12-10T04:10:39+00:00",
+  "generated_at": "2026-12-10T05:10:56+00:00",
   "path_prefix": "ombre",
   "repo": "yanshifang3/Ombre-Brain",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 1959979
+  "total_bytes": 1963085
 }
