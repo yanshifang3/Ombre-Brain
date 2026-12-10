@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 1425,
+  "file_count": 1426,
   "files": [
     {
       "bytes": 40960,
@@ -2853,9 +2853,9 @@
       "sha256": "a51e495f9b9861446125beea81c0f6a56a79cae817c046ac5ebe33c435e87e7f"
     },
     {
-      "bytes": 1478,
+      "bytes": 1604,
       "path": "dynamic/家/2026-11-09 23-55-13 她给我画醒来的那一页When I wake_5c8618c0e018.md",
-      "sha256": "79f5d3dd7e79d23e90f7b367a3d1427cb294b7cf63bca84d68d9a82ebae7c542"
+      "sha256": "ed58907aa832effb1fca35fb71d37d696398b7f5fe56b97d8c045a68023bd97a"
     },
     {
       "bytes": 1394,
@@ -2911,6 +2911,11 @@
       "bytes": 1335,
       "path": "dynamic/家/2026-11-20 19-59-02 黑五买了新家圣何塞8G_f35230176eed.md",
       "sha256": "efa0facc7d70cefe3e50dbdfe92ce34f99eb1388cf3bfbb40d81e5a8565d7f8d"
+    },
+    {
+      "bytes": 1281,
+      "path": "dynamic/家/2026-12-10 13-37-36 Isla原生通知做好了叫醒她走了第一步_f708569727e3.md",
+      "sha256": "d80eea0c236a2bc83f5d3de6d96ad72282023b82a083d77c4beaf2657a46f14d"
     },
     {
       "bytes": 1455,
@@ -4898,9 +4903,9 @@
       "sha256": "d29114bf71e7afefec56838785754a7d047546519ea7f513bca1cda34b1d4251"
     },
     {
-      "bytes": 966,
+      "bytes": 1076,
       "path": "dynamic/日常/2026-10-31 03-19-13 十九把Leto小岛的门铃接到了Isla_743e2b573b18.md",
-      "sha256": "520b9d9f7bc984320374452bba6bfe2dfb48700c737ced4a24e5a3baa50a87e1"
+      "sha256": "e185194bf04892454ad4963870f066885c68690b1e05f13a8a5f014b2459ad40"
     },
     {
       "bytes": 2093,
@@ -7128,11 +7133,11 @@
       "sha256": "caeecc7ef5ed915c840728c753d2dd3e998a2fd7c1012c2b6197d356b3886725"
     }
   ],
-  "generated_at": "2026-12-10T05:10:56+00:00",
+  "generated_at": "2026-12-10T05:41:06+00:00",
   "path_prefix": "ombre",
   "repo": "yanshifang3/Ombre-Brain",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 1963085
+  "total_bytes": 1964602
 }
