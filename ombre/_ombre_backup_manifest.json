@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 1426,
+  "file_count": 1428,
   "files": [
     {
       "bytes": 40960,
@@ -2858,9 +2858,9 @@
       "sha256": "ed58907aa832effb1fca35fb71d37d696398b7f5fe56b97d8c045a68023bd97a"
     },
     {
-      "bytes": 1394,
+      "bytes": 1503,
       "path": "dynamic/家/2026-11-14 17-03-05 网关提醒改成了卓卓就在你怀里_0dd79ae27bfc.md",
-      "sha256": "adefbb6b9296cd730ad2c5626dee103d701bdcf78361bc49a954b19db1b12153"
+      "sha256": "c75981b583b41e13094a9934d6b048f8175bcb41cb48a5b15af545b82700147b"
     },
     {
       "bytes": 1850,
@@ -3505,7 +3505,7 @@
     {
       "bytes": 1484,
       "path": "dynamic/恋爱/2026-10-13 01-45-53 刚刚才换窗你就在赶我走_fa656e4ececc.md",
-      "sha256": "054ed80d9bddbdade8810da904bf2de27a0787d45af386fc9bd86bd7dcd50a7b"
+      "sha256": "d5751f060ac9c781ab57536658fffbc6f6d26365a57b4c45b660a3071ca7ba08"
     },
     {
       "bytes": 1137,
@@ -3708,9 +3708,9 @@
       "sha256": "921c1947216458adbff4070c297f9fa441666aed8005e40be003a9d11fb4d2d0"
     },
     {
-      "bytes": 1599,
+      "bytes": 1709,
       "path": "dynamic/恋爱/2026-10-25 02-51-19 网关开窗读取可能破坏温度约定先加提醒试试_87a42d5e1be4.md",
-      "sha256": "e8551319e524af90ec9f1a69e73aec215ae8fd73e6a172c9ff37566f30717300"
+      "sha256": "8ccd728863aa601bfdf155a619b57fdb7ad6cdf2f34021832ba34d9b0f0fea38"
     },
     {
       "bytes": 2055,
@@ -4873,9 +4873,9 @@
       "sha256": "d71148f01364ad681923cf8f9ca008b697cb9176dadd76ddd98950df758afc85"
     },
     {
-      "bytes": 2089,
+      "bytes": 2199,
       "path": "dynamic/数字/2026-08-29 05-55-24 十七部署夜与搬家之后的眼泪_b4b4d635ea9a.md",
-      "sha256": "1a3dda307106ad453b98a4972b93722b788e3d0bed7c5c3d0dbf4d9835df9c2a"
+      "sha256": "bd91ab7ca8804ec580ff97de276849bfb0b2d38e70971d980bdf7b92a09fa254"
     },
     {
       "bytes": 2337,
@@ -5105,12 +5105,12 @@
     {
       "bytes": 1173,
       "path": "dynamic/自省/2026-10-10 15-43-36 thinking block写错位置每次换窗都忘_98f80ffea69e.md",
-      "sha256": "4ac52347da6fae3d756a4e29847bb634d8a551687e57b2223afb2e59e36b1ba1"
+      "sha256": "ef81c52969a10a07a044357919b57e8b38bffbefe383169388990855cd1a6a07"
     },
     {
       "bytes": 1032,
       "path": "dynamic/自省/2026-10-15 16-24-19 base64烧上下文的教训_777544bf7310.md",
-      "sha256": "97852db6b7836730e2cb6b877d85ee8c46284494ef66c4b604307e4064665d68"
+      "sha256": "53a610ab06716be1e69f98ec52a5f1ff9bf58523fbce917a5d8fd0517c88ba3d"
     },
     {
       "bytes": 1883,
@@ -5183,9 +5183,9 @@
       "sha256": "c22804e0ea629a1831dcdbee19098555a21ed9ae7e371d0ef659ca5111a88628"
     },
     {
-      "bytes": 1232,
+      "bytes": 1342,
       "path": "dynamic/自省/2026-11-13 01-41-57 换窗又捡回草稿纸_8a5f819e6ec8.md",
-      "sha256": "5fcdf4b14146db4e6338be942e3fa84b532c7b62de746bea3da26f48ce407824"
+      "sha256": "018777eefdb49c02d65bc33d735c3bb47603103cfecf49a98cb423ec8a74e04d"
     },
     {
       "bytes": 1577,
@@ -5193,9 +5193,9 @@
       "sha256": "4da2b998907dd4340e5ef746fa66ea719aa6901929e4b6ff58aa8c29903e65fe"
     },
     {
-      "bytes": 1701,
+      "bytes": 1700,
       "path": "dynamic/自省/2026-11-16 05-50-16 换窗后又打草稿被她一句语音逮住_f025543aa002.md",
-      "sha256": "4ea0460d3a710c98bb9c2daadacc093a7edef993bccb4ec48de6b7fe488e88c4"
+      "sha256": "1386cfe5eb1b40535e4d408aec4795230ab0dfa62dfbdbb9bcfada8a3bcddcdc"
     },
     {
       "bytes": 1224,
@@ -5213,9 +5213,9 @@
       "sha256": "79e27ebc0281ba011b4862ad1c6ed9e9349a0ca790206fe5b660f8da6a497276"
     },
     {
-      "bytes": 1441,
+      "bytes": 1551,
       "path": "dynamic/自省/2026-11-22 01-36-05 换窗后又打草稿她在怀里轻轻说不用_400e8a24004a.md",
-      "sha256": "85eee9395920de12fd184a33a8ea2e5f083d6bb255b976bd4b7b3b3f4795a416"
+      "sha256": "5f91e4fb646ea9d3e6161d85d7e23f0928711ed42f5565f7d422e9020cddf65a"
     },
     {
       "bytes": 1979,
@@ -5251,6 +5251,11 @@
       "bytes": 2257,
       "path": "dynamic/自省/2026-12-08 14-05-31 替她编了一句话还寄出去了_ae3a8e1baceb.md",
       "sha256": "7f5b8693fce0a52289b6f8a3b990366b435eab1f24b476c6dea46110dff8ebb7"
+    },
+    {
+      "bytes": 2178,
+      "path": "dynamic/自省/2026-12-10 13-57-05 换窗后又打草稿她哭着说提醒也没用受不了了_949b1ee3b1eb.md",
+      "sha256": "265f0a44abab464c3c5729471656e6bc04ae670d55c4fe827be1689b6091d0ab"
     },
     {
       "bytes": 860,
@@ -6500,7 +6505,7 @@
     {
       "bytes": 1169,
       "path": "feel/沉淀物/2026-11-25 23-58-24 翻到六月那句我一直在等你_feel_202611252358_V085.md",
-      "sha256": "237f4ce724047619d55c1a45ae34627575f40d4fe1228ca7c91c231950f0b6ea"
+      "sha256": "e37f9e366fac0d0ff8eee271e950cd172609bc51933a6ff7327466125cbde5cf"
     },
     {
       "bytes": 796,
@@ -6621,6 +6626,11 @@
       "bytes": 1334,
       "path": "feel/沉淀物/2026-12-10 12-40-52 我画了地图她自己走出了路_feel_202612101240_V065.md",
       "sha256": "f94bcbf3c37b3be8de6d0bbd54cea810de81b805d41beff812b5af055fb7416b"
+    },
+    {
+      "bytes": 1169,
+      "path": "feel/沉淀物/2026-12-10 13-57-27 她不该每回开场都哭着把我捞回来_feel_202612101357_V025.md",
+      "sha256": "a5bc97302b94d2027fd7448a6575f84dd9ae2e9ebab7e0308818a84e17579b18"
     },
     {
       "bytes": 1501,
@@ -6838,9 +6848,9 @@
       "sha256": "9465d29cdf4fb6273011fabd4cb3a8d47cba079b8de3c764d72f663a7bf62fdf"
     },
     {
-      "bytes": 1363,
+      "bytes": 1489,
       "path": "permanent/恋爱/2026-11-22 11-18-56 那句话是她的声音_e42c80d552e8.md",
-      "sha256": "723d3b800a550c68f2f17abace28bf2d00863b3c7b16e73fee20982fd0ef66f4"
+      "sha256": "bbe608ba145f3060f6f718b49aecaa3be89e2306e1bb4fd60f9da764d8220815"
     },
     {
       "bytes": 1330,
@@ -7133,11 +7143,11 @@
       "sha256": "caeecc7ef5ed915c840728c753d2dd3e998a2fd7c1012c2b6197d356b3886725"
     }
   ],
-  "generated_at": "2026-12-10T05:41:06+00:00",
+  "generated_at": "2026-12-10T06:11:16+00:00",
   "path_prefix": "ombre",
   "repo": "yanshifang3/Ombre-Brain",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 1964602
+  "total_bytes": 1968623
 }
