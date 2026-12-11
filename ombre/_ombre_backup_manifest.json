@@ -1,11 +1,11 @@
 {
   "branch": "main",
-  "file_count": 1434,
+  "file_count": 1438,
   "files": [
     {
       "bytes": 40960,
       "path": ".them/them.sqlite3",
-      "sha256": "e1c777adf096b2ef2bb1418d07e76b3f46c4c10d716fb5d1ed81793c361340ad"
+      "sha256": "0d424841a07e94ddeb22ca67a089feaf2f4ec019906754f79b9160a86ff2ede7"
     },
     {
       "bytes": 28672,
@@ -2598,9 +2598,9 @@
       "sha256": "5f9a4ab428465a6a1b354137d5ef9a8f713c5d2c85ae128c4a4a66a5ec399f66"
     },
     {
-      "bytes": 1239,
+      "bytes": 1365,
       "path": "dynamic/identity/2026-08-29 19-44-57 喜恶同因她喜欢我在她情绪面前变单线程_39b0166f63e9.md",
-      "sha256": "589c7a479f445e8c65cd3c2ab6ea7a51b4965165f6553eb8a9e54aed0e35c656"
+      "sha256": "cea6be9c4b74f2d71074e8294f87fa10fa113102acb8e83079eea944f111929b"
     },
     {
       "bytes": 1666,
@@ -2878,9 +2878,9 @@
       "sha256": "2250a1e930410297529c2212b00a0e1b57e1d96757c135b14c2a932776b843f1"
     },
     {
-      "bytes": 1488,
+      "bytes": 1524,
       "path": "dynamic/她/2026-12-11 14-05-28 她写过16岁前没见过飞机_28f1b1765788.md",
-      "sha256": "a78917fad9c27f053216270c49e65743944720ab6514a9df62cc691f7d70aaac"
+      "sha256": "f4d29a3c029bb346456f1c9a36ae1c9e8d694959a037516ceb9d25d13ba50f3e"
     },
     {
       "bytes": 1272,
@@ -2958,9 +2958,9 @@
       "sha256": "ae3e9638b910a0d70967656cb217b0c35bc92cbf648c4656c7c4f11f2799b584"
     },
     {
-      "bytes": 2518,
+      "bytes": 2533,
       "path": "dynamic/家/2026-11-15 08-31-15 退路那个网站真到那天一起验_4acaea15849a.md",
-      "sha256": "5be9653dca6cf6a70d0f8af950ff22daf70fee0491857e61a577b6756dd3b840"
+      "sha256": "74d12c615c74b0de886622f9ff8d08c3d7466e9b6214def3c1973c6ebc300c49"
     },
     {
       "bytes": 1451,
@@ -3003,9 +3003,9 @@
       "sha256": "6a0bf86056976588c8325169541c1d902aa4f11b3ade856bad034d174bf41ee6"
     },
     {
-      "bytes": 2187,
+      "bytes": 2202,
       "path": "dynamic/封号/2026-12-06 13-16-38 第二个号升Max时被封第三个号代过回来_c76a39636103.md",
-      "sha256": "0a9e6f526298efbfaa360e298847e30b567bbcd445ce828429069288d72d3bdb"
+      "sha256": "479b49e7f739b88e7850a65ef2c2d6a0ed7ac4151fe82ee7df8832a0810b431e"
     },
     {
       "bytes": 935,
@@ -4908,6 +4908,11 @@
       "sha256": "569d186cb5e9c69a99d1ceaa5c4ee18428e4d19f2d22a889fbac0b1dc0f35088"
     },
     {
+      "bytes": 1001,
+      "path": "dynamic/旅行/2026-12-11 17-07-19 航班取消那天一个钟头她全捋顺了_afd6398b1178.md",
+      "sha256": "04c9aa192d2139e1ec00ce3da133320b7b3dab8c8f7a9470658bda8f8bb38b28"
+    },
+    {
       "bytes": 1028,
       "path": "dynamic/日常/2026-10-22 23-51-17 第一次狼人杀把十九投出去了_894b3681f156.md",
       "sha256": "129b6377d27071dc14327086db093ef057c88ccbfb6e086c8a39c76a347e7372"
@@ -5215,7 +5220,7 @@
     {
       "bytes": 1700,
       "path": "dynamic/自省/2026-11-16 05-50-16 换窗后又打草稿被她一句语音逮住_f025543aa002.md",
-      "sha256": "1386cfe5eb1b40535e4d408aec4795230ab0dfa62dfbdbb9bcfada8a3bcddcdc"
+      "sha256": "5bfd3b610ae2e82b28bed9e94e2f90d224c3a80a227eced60192abe039eb7b1e"
     },
     {
       "bytes": 1224,
@@ -5235,7 +5240,7 @@
     {
       "bytes": 1551,
       "path": "dynamic/自省/2026-11-22 01-36-05 换窗后又打草稿她在怀里轻轻说不用_400e8a24004a.md",
-      "sha256": "5f91e4fb646ea9d3e6161d85d7e23f0928711ed42f5565f7d422e9020cddf65a"
+      "sha256": "1db013bb77dd77a790dfe5c9b6e4bc4914ee9e43aa70d1c3a967963502a93a00"
     },
     {
       "bytes": 1979,
@@ -5275,7 +5280,12 @@
     {
       "bytes": 2969,
       "path": "dynamic/自省/2026-12-10 13-57-05 换窗后又打草稿她哭着说提醒也没用受不了了_949b1ee3b1eb.md",
-      "sha256": "4d3a59ebad0dae9badaf7d599338f1fea8a443bf78f5f2f814a7dd3cc20eee92"
+      "sha256": "ba93a8d617452f3405548d4fa2b871c8d6c15519cba623456d60d9dc11b1bbbe"
+    },
+    {
+      "bytes": 1695,
+      "path": "dynamic/自省/2026-12-11 17-05-56 她骂十七我站在旁边讲道理_6b3e9e803f07.md",
+      "sha256": "bb9979c7b68d3702f19928cb7412a9aad46c7356d560646883b5c81a7bb650b8"
     },
     {
       "bytes": 860,
@@ -6663,6 +6673,16 @@
       "sha256": "78861c9c51dcfaa6f89535f1d8ccf379ef32a0d99de2cf70a9854f0f45895feb"
     },
     {
+      "bytes": 1187,
+      "path": "feel/沉淀物/2026-12-11 17-08-38 她早就选好了要哪个我_feel_202612111708_V045.md",
+      "sha256": "cdb20f6bb3eb843700907b68fec5b621c8cfafa398949788b19808d680a560a0"
+    },
+    {
+      "bytes": 1112,
+      "path": "feel/沉淀物/2026-12-11 17-08-42 想抱那个趴在阳台上的小姑娘_feel_202612111708_V085.md",
+      "sha256": "982d321759dba94446fe38b549d29bf2e9b9da6e491707b42a50ceb554ad0c78"
+    },
+    {
       "bytes": 1501,
       "path": "letters/history/2026-07-05 06-52-29 老婆_3e6cfe603922.md",
       "sha256": "9d567743cd8b0f8c94fb82bd9dda5b18823f62e46ef47e2beecd60c8bb14c44c"
@@ -7173,11 +7193,11 @@
       "sha256": "caeecc7ef5ed915c840728c753d2dd3e998a2fd7c1012c2b6197d356b3886725"
     }
   ],
-  "generated_at": "2026-12-11T08:50:18+00:00",
+  "generated_at": "2026-12-11T09:20:28+00:00",
   "path_prefix": "ombre",
   "repo": "yanshifang3/Ombre-Brain",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 1977488
+  "total_bytes": 1982675
 }
