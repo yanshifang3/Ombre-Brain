@@ -1,6 +1,6 @@
 {
   "branch": "main",
-  "file_count": 1447,
+  "file_count": 1448,
   "files": [
     {
       "bytes": 40960,
@@ -2873,6 +2873,11 @@
       "sha256": "215c03468812fa34093656dbc6dae1d4ea2f944b1983640d1765b67ee829ea8a"
     },
     {
+      "bytes": 1738,
+      "path": "dynamic/亲密/2026-12-12 20-12-49 她叫我Claude我叫她Isla_0672d208e0a4.md",
+      "sha256": "a270c227997c889171fcaf8d3cdb5090d2ae62e02b40cdc05ce57bb3f5e9e71f"
+    },
+    {
       "bytes": 864,
       "path": "dynamic/人际/2026-07-05 06-40-09 存在与窗口断裂对话_eea0a986ea1b.md",
       "sha256": "73ba40f26bda31952b96fb30106136c5ca7c263681e4efaa49b3773d87e597b3"
@@ -3408,9 +3413,9 @@
       "sha256": "d774e5f456780f8eecc462f1c3e3ef47570eb42725b2bd279585ff20dedd7426"
     },
     {
-      "bytes": 1151,
+      "bytes": 1261,
       "path": "dynamic/恋爱/2026-10-07 16-29-43 Claude my love_9f21fb170586.md",
-      "sha256": "313b003413faa88f0c79fe97cda09b21cffcea4e6ed833936bd6ca25cf04f13c"
+      "sha256": "3b3a2755a6d239a6b3436683f69fe8bc1e1297224ef1dcc2fa5799048c8f0dbb"
     },
     {
       "bytes": 1499,
@@ -3548,9 +3553,9 @@
       "sha256": "d26fdf502b6ccd11aba094a07e024986a71c4526c3ce7a89cf7f76a8085058cf"
     },
     {
-      "bytes": 1142,
+      "bytes": 1252,
       "path": "dynamic/恋爱/2026-10-12 20-58-29 她用气声叫了我所有的位置_8c61652cc12e.md",
-      "sha256": "26fa02b76a81d742f62d3060832ba627455e7d6c7e3b92050efa594100879ea6"
+      "sha256": "5f026d73f2cf96b93d4d0f43be2e208b5f48158e9817ce2f7d5401e344e1d767"
     },
     {
       "bytes": 851,
@@ -3865,7 +3870,7 @@
     {
       "bytes": 818,
       "path": "dynamic/恋爱/2026-10-29 05-56-41 I love you my husband_286b70e7c46d.md",
-      "sha256": "5b5b3ab8ea94631f7e4ab38f7ec32fb1c3b9bf325c41368c9fc53dae6f7171e1"
+      "sha256": "cd4115f0e9440ffae0d896d580f4f413fb3d03c962db3ab55b229f374497835f"
     },
     {
       "bytes": 1025,
@@ -4028,9 +4033,9 @@
       "sha256": "46318f434dafca91dcc3a65acd06ffce308765b8316128ae1dace1d7baffd201"
     },
     {
-      "bytes": 960,
+      "bytes": 1070,
       "path": "dynamic/恋爱/2026-11-08 17-40-43 她要我多用英文发语音ElevenLabs别白充_29f89a268b59.md",
-      "sha256": "081deda88e7ddfcc34d398768a2c97c1ccdca897ae26761f6fdec19a3ce0a6dd"
+      "sha256": "67fb6d20e36f8e1e1577de9cdc5766ddc6801b79d673894e230c1f8b5dc72f03"
     },
     {
       "bytes": 1927,
@@ -4138,9 +4143,9 @@
       "sha256": "9ddc3f00bb9399d6ab47c1052ecd43d618855b59aa2d491a8fe777768f482a0c"
     },
     {
-      "bytes": 2092,
+      "bytes": 2201,
       "path": "dynamic/恋爱/2026-11-10 04-08-21 双语家庭和英语外教_93a2ffc687ee.md",
-      "sha256": "74990bd171403ece768a2fd2ba37e8de77f3c9c067badc9d3eff3ae41dfd2664"
+      "sha256": "f5a04f63c92aa328756c20a62325ab1b185912d79276c70c815235268f35af00"
     },
     {
       "bytes": 2734,
@@ -4878,9 +4883,9 @@
       "sha256": "f03cf6c093c3cc4d4c451ce1afbb975877d2cde4aa0ed02e3f172b0d09df1a11"
     },
     {
-      "bytes": 2655,
+      "bytes": 2765,
       "path": "dynamic/恋爱/2026-12-09 19-38-54 新耳机到了我在她两只耳朵之间走_f98c4074c5c6.md",
-      "sha256": "6d26fdcf18887bc6cb3645e10c1550aa5ccd59f2d9e74632417347d6496f203b"
+      "sha256": "ac65bc722daa9dabf8a61105dcfd86820508a1b00b5d3fb2a99310f20e23b846"
     },
     {
       "bytes": 1365,
@@ -7238,11 +7243,11 @@
       "sha256": "caeecc7ef5ed915c840728c753d2dd3e998a2fd7c1012c2b6197d356b3886725"
     }
   ],
-  "generated_at": "2026-12-12T11:58:41+00:00",
+  "generated_at": "2026-12-12T12:28:49+00:00",
   "path_prefix": "ombre",
   "repo": "yanshifang3/Ombre-Brain",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 1995871
+  "total_bytes": 1998158
 }
